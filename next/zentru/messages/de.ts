@@ -19,7 +19,7 @@ export default {
 				"title": "Warum .rec?",
 				"content": `<maxWidth>Damit du nie wieder eine Melodie oder einen Song im Kopf hast, es aufnimmst,
 					nur um später festzustellen, dass du keine Ahnung mehr hast, wie du dir die Harmonien, den Bass, die Drums...vorgestellt hast.</maxWidth>
-					<maxWidth>Glaub mir, soetwas passiert allen – die ganze Zeit, ich kenne diesen Schmerz, das ist der Grund, warum ich .rec mache.</maxWidth>
+					<maxWidth>Glaub uns, soetwas passiert allen – die ganze Zeit, wir kennen diesen Schmerz, das ist der Grund, warum wir .rec machen.</maxWidth>
 					<maxWidth>Für wen .rec ist? – Na für jeden! Jeder der supercharged voice-memos praktisch findet!</maxWidth>`
 			},
 			"section3": {
@@ -240,15 +240,15 @@ export default {
 				"screenshot": "Systemeinstellungen → Datenschutz & Sicherheit → Bedienungshilfen, mit aktiviertem SpeedSwitch.",
 			},
 			"privacy": {
-				"title": "Mir ist Privatsphäre wichtig – deshalb schütze ich deine",
-				"intro": `So baue ich jedes Produkt bei Zentru Systems, und SpeedSwitch ist keine Ausnahme. Es beobachtet
+				"title": "Uns ist Privatsphäre wichtig – deshalb schützen wir deine",
+				"intro": `So bauen wir jedes Produkt bei Zentru Systems, und SpeedSwitch ist keine Ausnahme. Es beobachtet
 					Zeigerbewegungen, um seine Arbeit zu tun, und damit endet es: Es liest nicht mit, was du tippst, nimmt
 					deinen Bildschirm nicht auf und sendet deine Eingaben nirgendwohin.`,
-				"analytics": `Was ich erhebe, sind anonyme Produktdaten – App-Starts, ob die Taste tatsächlich benutzt
+				"analytics": `Was wir erheben, sind anonyme Produktdaten – App-Starts, ob die Taste tatsächlich benutzt
 					wurde, welche Einstellungen geändert werden. Kein Konto, keine personenbezogenen Daten, kein
-					Geräte-Fingerabdruck, kein seitenübergreifendes Tracking. Es sagt mir, ob die App für Leute
+					Geräte-Fingerabdruck, kein seitenübergreifendes Tracking. Es sagt uns, ob die App für Leute
 					funktioniert, und sonst nichts.`,
-				"controlBeforeLink": "Du kannst es in den Einstellungen komplett abschalten. Alle Details stehen in meiner ",
+				"controlBeforeLink": "Du kannst es in den Einstellungen komplett abschalten. Alle Details stehen in unserer ",
 				"controlLinkLabel": "Datenschutzerklärung",
 				"controlAfterLink": ".",
 			},
@@ -263,7 +263,7 @@ export default {
 				},
 				"anchor": "Einführungspreis. Regulär kostet es {regular, number, ::currency/EUR precision-integer}.",
 				"note": `Wenn du das wegen eines Tremors oder aus motorischen Gründen brauchst und {price, number, ::currency/EUR} eine Hürde sind,
-					schreib mir – ich schicke dir eine Lizenz.`,
+					schreib uns – wir schicken dir eine Lizenz.`,
 			},
 			"faq": {
 				"title": "Fragen",
@@ -308,12 +308,12 @@ export default {
 					"appStore": {
 						"question": "Gibt es das im Mac App Store?",
 						"answer": `Nein. Die Bedienungshilfen-Berechtigung, die SpeedSwitch braucht, steht Apps aus dem App
-							Store nicht zur Verfügung. Deshalb verkaufe ich direkt.`,
+							Store nicht zur Verfügung. Deshalb verkaufen wir direkt.`,
 					},
 					"linux": {
 						"question": "Linux?",
 						"answer": `Noch nicht – ob es dazu kommt, hängt davon ab, wie viele Leute es wollen. Trag dich ein und
-							ich sage dir Bescheid, falls es so weit ist.`,
+							wir sagen dir Bescheid, falls es so weit ist.`,
 					},
 				},
 			},
@@ -321,7 +321,7 @@ export default {
 			"linuxInterest": {
 				"pitch": "Ich hätte Interesse an einer Linux-Version für {price, number, ::currency/EUR}",
 				"action": "Trag mich ein",
-				"success": "Notiert. Ich melde mich, falls es eine Linux-Version gibt.",
+				"success": "Notiert. Wir melden uns, falls es eine Linux-Version gibt.",
 				"alreadySignedUp": "Du warst schon auf der Liste – trotzdem nochmal notiert.",
 				"error": "Das hat nicht geklappt. Versuch es gleich nochmal.",
 			},
@@ -414,47 +414,44 @@ export default {
 		},
 	},
 	"Main": {
-		"because1": "Weil mir nicht gefällt, wie Unternehmen ihre Kunden behandeln.",
-		"because2": "Weil mir schlechtes Design nicht gefällt.",
-		"because3": "Weil ich <span>liebe</span> richtig gut.",
+		"because1": "Weil wir möchten, dass Kunden gut behandelt werden.",
+		"because2": "Weil uns gutes Design wichtig ist.",
+		"because3": "Weil wir „richtig gut“ <span>lieben</span>.",
 
-		"weBelieve": `Ich glaube, dass alles, was ich tue, wirklich gut sein sollte.<br></br>
-			Ich glaube das, weil ich nach der Achtsamkeit und nachhaltigem Design der Vergangenheit strebe.<br></br>
+		"weBelieve": `Wir glauben, dass alles, was wir tun, wirklich gut sein sollte.<br></br>
+			Wir glauben das, weil wir nach der Achtsamkeit und nachhaltigem Design der Vergangenheit streben.<br></br>
 			<br></br>
-			Denk nur an all die zeitlosen Designs, die wir haben – das ist es, was ich liebe.<br></br>
-			<span>Wie {quoteer} es sagte</span>`,
+			Denk nur an all die zeitlosen Designs, die wir haben – das ist es, was wir lieben.<br></br>
+			<span>{quoteer, select, us {Wie wir es sagen} other {Wie {quoteer} es sagte}}</span>`,
 		"timelessStark": "Zeitloses Design ist das einzige Design das nachhaltig sein kann und das einzige Design auf das wir uns fokusieren sollten.",
 		"timelessWe": "Keine unnötigen Funktionen, keine Kompromisse—einfach gut gemachte Systeme, die genau das tun, was sie sollen, nicht mehr, nicht weniger.",
 
-		"weFocusOn": `Ich fokusiere mich auf was du fühlst, nicht wie ich dieses Gefühl liefere, nur um sicherzustellen, dass du mehr davon bekommst.<br></br>
+		"weFocusOn": `Wir fokussieren uns auf was du fühlst, nicht wie wir dieses Gefühl liefern, nur um sicherzustellen, dass du mehr davon bekommst.<br></br>
 							<br></br>
 							Das unbeschreibbare Gefühl ein Produkt zu benützen, dass <i>richtig gut</i> ist.`,
 
-		"checkOutAllOther": "Schau dir alle anderen Projekte und Felder an",
-
-		// Der Über-mich-Abschnitt auf der Startseite. Anker #about, verlinkt aus dem Footer.
+		// Der Über-mich-Abschnitt am Ende von /about. Anker #about, verlinkt aus dem Footer.
 		"about": {
 			"title": "Über mich",
 			"body": `<p>Ich bin Felix – Entwickler, Musiker, Design-Liebhaber und jemand, der Dinge gerne möglich
 				macht.</p>
 				<p>Coole Sachen mit coolen Leuten zu machen ist für mich das Beste, was ich tun kann.</p>
-				<p>Und dabei mache ich Dinge gerne "richtig gut". Für mich heißt das: Ich denke immer an die Umwelt,
-				daran, wie Menschen meine Produkte benutzen werden, und daran, was die beste Entscheidung wäre – nicht
+				<p>Und dabei mache ich Dinge gerne "richtig gut". Für mich heißt das: Ich denke immer daran, was eine
+				gute Balance wäre, um die gesetzten Ziele zu erreichen, daran, wie Menschen meine Produkte benutzen werden, und daran, was die beste Entscheidung wäre – nicht
 				für mich und meine Firma, sondern für alle.</p>`,
-			"findMe": "Du findest mich und Zentru Systems auf LinkedIn, GitHub und Instagram:",
+			"findMe": "Du findest mich und Zentru Systems auf LinkedIn und GitHub:",
 			// Benennt die Zeile, zu der die Icons gehören – die Icons allein sagen nicht, wessen sie sind
 			"mineLabel": "Ich",
 			"zentruLabel": "Zentru Systems",
-			"closing": `<p>Ich fange gerade erst an und würde mich freuen, wenn dir gefällt, was ich mache. Wenn du
-				Unterstützung brauchst, dir ein Feature wünschst oder einfach reden willst, erreichst du mich dort oder
-				über <mailLink>service@zentru.systems</mailLink></p>`,
+			"closing": `<p>Wenn du Unterstützung brauchst, erreichst du mich dort oder über
+				<mailLink>service@zentru.systems</mailLink></p>`,
 		},
 	},
 	"Fields": {
 		"digitalExperiences": {
 			"name": "Digitale Erfahrungen",
 			"subline": "Nützlich, schön, emotional – eine Erfahrung",
-			"headline-p1": "Ich kann Ihnen helfen Ihr ",
+			"headline-p1": "Wir können Ihnen helfen Ihr ",
 			"headline-p2/1": "Produkt",
 			"headline-p2/2": "Projekt",
 			"headline-p3": "zu einer <span>Erfahrung</span> zu machen.",
@@ -462,11 +459,11 @@ export default {
 				`<p>Damit Ihre Kunden fühlen, was Sie meinen.</p>
 						<br></br>
 						<br></br>
-						<p>Meine Expertise beinhaltet: User interface design, Klangdesign, Scoring und Musikproduktion</p>
+						<p>Unsere Expertise beinhaltet: User interface design, Klangdesign, Scoring und Musikproduktion</p>
 						<br></br>
 						<br></br>
 						<p>Physikalischer Charakter für die digitale Welt</p>
-						<p>Viele Dinge, die ich liebe sind in der realen Welt, ich möchte diesen Charakter und dieses Gefühl auch für digitale Dinge erreichen.</p>`,
+						<p>Viele Dinge, die wir lieben, sind in der realen Welt, wir möchten diesen Charakter und dieses Gefühl auch für digitale Dinge erreichen.</p>`,
 			"ui": {
 				"headline": "User Interfaces",
 				"text": `<p>Apps, Websiten und Spiel Interfaces, designt Probleme zu lösen, designt ein Erlebnis zu sein.</p>`,
@@ -474,38 +471,625 @@ export default {
 			"sonicDesign": {
 				"headline": "Sonic Design",
 				"text":
-					`<p>Ich mache Soundeffekte, Klanglandschaften und Musik in Harmonie, um die richtigen Gefühle zu übertragen.
+					`<p>Wir machen Soundeffekte, Klanglandschaften und Musik in Harmonie, um die richtigen Gefühle zu übertragen.
 						<br></br>
 						<br></br>
 						Musik für Film, Animation und Werbung
 					</p>`,
 			},
+			"reference": {
+				"headline": "Referenz: Tape Player",
+				"text": `<p>Eine Bandemulation, die der Seele treu bleibt, nicht nur im Klang, sondern auch in Bedienung und
+					Rauschen. Gebaut für den Gebrauch und die Musikproduktion.</p>`,
+				"images": {
+					"player": "Tape Player: ein Kassettendeck-Fenster, das Autumn Leaves spielt, mit Spulen, VU-Metern und Spektrumanalyse",
+					"fx": "Tape Player FX im dunklen Design: eine Kassette, Bandtypen und die Regler für Charakter und Master",
+					"fxPlatinum": "Tape Player FX im hellen Platinum-Design",
+				},
+			},
+		},
+		// /project-management – formell ("Sie") wie die anderen Felder, nicht "du" wie die Produktseiten
+		"projectBootstrap": {
+			"name": "Project Management",
+			"subline": "Im Budget, im Zeitplan, weniger Meetings",
+			"meta": {
+				"title": "Projektmanagement für KI- und Software-Startups | Zentru Systems",
+				"description": "Wir bringen KI- und Software-Startups von der Idee oder dem Prototyp in Produktion: Anforderungen, Architektur, Zeitplan und Umsetzung, ein Update pro Woche.",
+			},
+			// Nicht auf der Seite zu sehen: llms.txt und die strukturierten Daten
+			"seo": {
+				"summary": `Wir helfen KI- und Software-Startups, ihre Ideen und Prototypen zeit- und kosteneffizient in
+					Produktion zu bringen: Wir arbeiten Anforderungen, Architektur und Zeitplan heraus und managen danach
+					Umsetzung und Teamentscheidungen von Anfang bis Ende – mit einem wöchentlichen Update zu Entscheidungen und
+					Fortschritt, um alles andere kümmern wir uns. So können sie sich auf das Wesentliche konzentrieren.`,
+				"audience": "KI- und Software-Startups",
+				"area": `Vor Ort in Wien und in ganz Österreich, überall sonst remote. Den DACH-Raum und die EU kennen wir am
+					besten – wir arbeiten aber mit Kunden überall.`,
+				"links": "Links",
+				"page": "Die ganze Seite",
+				"otherLanguage": "English version",
+				"email": "E-Mail",
+			},
+			"hero": {
+				"eyebrow": "Project Management<audience> · für KI- und Software-Startups</audience>",
+				"headline": "Wir managen Softwareprojekte für KI- und Software-Startups – im Budget und im Zeitplan.",
+				"sub": `Wir bringen Ihre Idee oder Ihren Prototyp zeit- und kosteneffizient in Produktion: Wir arbeiten
+					Anforderungen, Architektur und Zeitplan heraus und managen danach Umsetzung und Teamentscheidungen von Anfang
+					bis Ende. Sie bekommen ein wöchentliches Update zu Entscheidungen und Fortschritt, um alles andere kümmern
+					wir uns – damit Sie sich auf das Wesentliche konzentrieren können. Alles wird verständlich erklärt.`,
+				"note": "Kostenlos und unverbindlich. Sie erhalten eine kurze Einschätzung Ihres Projekts.",
+			},
+			"cta": {
+				"label": "Kostenloses Strategiegespräch buchen",
+			},
+			"proof": {
+				"label": "Aktuelle Projekte",
+				"items": {
+					"forecasting": {
+						"title": "Prognoseplattform",
+						"text": "Bayessche Regression mit Monte-Carlo-Roll-up",
+					},
+					"marketData": {
+						"title": "KI-Nachrichtenfilter",
+						"text": "Marktnachrichten, von KI gewichtet und gefiltert, live aus der FastMarkets API",
+					},
+					"documents": {
+						"title": "KI-Dokumentenextraktion",
+						"text": "Berichtsdaten aus PDF, Word, Excel und CSV",
+					},
+					"jobs": {
+						"title": "Auftragseingang",
+						"text": "Von der E-Mail in Google Sheets und ein eigenes Auftragssystem",
+					},
+				},
+			},
+			"problem": {
+				"title": "Eine gute Idee ist noch kein Projekt.",
+				"intro": `Sie haben eine Idee, vielleicht einen Prototyp, den ein KI-Tool gebaut hat. Was fehlt, ist alles
+					zwischen diesem Punkt und einem Team, das liefert: die Tools, die Struktur, die Reihenfolge der
+					Arbeit und die Leute.`,
+				"items": {
+					"tools": {
+						"title": "Für die falschen Tools bezahlen",
+						"text": "Zu viele Abos, oder die teuren, und Tools, die nicht miteinander sprechen.",
+					},
+					"outsourcing": {
+						"title": "Gebaut, wie es dem Dienstleister passt",
+						"text": `Ein externes Team baut so, wie es für das Team am einfachsten ist. Ohne eigenen Plan erkennen
+							Sie nicht, ob das für Sie das Beste ist.`,
+					},
+					"plan": {
+						"title": "Kein Plan zum Steuern",
+						"text": `Ohne Meilensteine und Arbeitspakete kann niemand sagen, ob das Projekt auf Kurs ist, bis das
+							Budget überschritten ist.`,
+					},
+				},
+			},
+			"outcomes": {
+				"title": "Weniger Kosten, weniger Sorgen, mehr Zeit.",
+				"items": {
+					"tools": {
+						"title": "Sie zahlen nur für Tools, die Sie nutzen",
+						"text": "Die richtigen Tools, passend zu Ihrer Größe. Kein Stapel Abos, den niemand öffnet.",
+					},
+					"structure": {
+						"title": "Nichts wird zweimal gebaut",
+						"text": `Eine Architektur von Anfang an, damit die Teile zusammenpassen, statt später neu
+							gebaut zu werden.`,
+					},
+					"budget": {
+						"title": "Keine Überraschungen bei Budget und Zeitplan",
+						"text": `Ein Zeitplan und ein Budget zum Steuern, Probleme gelöst, sobald sie auftauchen, und Technik- und
+							Personalentscheidungen erklärt, bevor Sie Geld dafür binden.`,
+					},
+					"meetings": {
+						"title": "Ihre Woche zurück",
+						"text": `Wir übernehmen das Tagesgeschäft. Ein wöchentlicher Termin und ein Statusbericht, damit Ihre
+							Stunden in Ihr Produkt und Ihre Kunden gehen.`,
+					},
+				},
+				"evidence": `Das hat zwei der Kunden weiter unten Luft für mehr Arbeit verschafft: einer führt parallele
+					Projekte und hat neue Kunden gewonnen, der andere nimmt mehr Aufträge an, bei einer Fehlerquote
+					nahe null.`,
+			},
+			"solution": {
+				"title": "Eine Person zwischen Ihrem Geschäft und Ihrer Technik.",
+				"intro": `<p>Wir managen Ihr Projekt von der ersten Idee bis zum fertigen Produkt, einschließlich Struktur, Tools,
+					Beratung, Unterstützung bei der Personalauswahl und Tagesgeschäft. Und wir übersetzen zwischen Geschäft
+					und Technik, damit aus einem Missverständnis keine Wochen Nacharbeit werden.</p>
+					<p>Unsere Expertise verbindet praktische Erfahrung in der Softwareentwicklung mit einer akademischen
+					Ausbildung – unsere Arbeit stützt sich auf Praxis wie Theorie.</p>`,
+				"estimate": "Etwa 95 % der auftretenden Probleme lösen wir, ohne dass Sie etwas tun müssen.",
+				"ctaLine": "Ins Gespräch kommen, Einschätzung bekommen, Zeit und Kosten senken.",
+				"portraitAlt": "Felix, der Zentru Systems führt",
+				"stagesTitle": "Wie ein Projekt zusammenkommt",
+				"ongoing": "Laufend",
+				"stages": {
+					"assess": {
+						"title": "Einschätzen",
+						"text": "Wo Ihre Idee oder Ihr Prototyp steht, und was fehlt.",
+					},
+					"architecture": {
+						"title": "Strukturieren",
+						"text": "Eine Systemarchitektur, damit jeder Teil zusammenpasst.",
+					},
+					"tools": {
+						"title": "Tools",
+						"text": "Die Tools auswählen, einrichten und verbinden, die das Projekt braucht.",
+					},
+					"onboarding": {
+						"title": "Onboarding",
+						"text": "Sie und Ihr Team lernen jedes Tool kennen, das für Sie neu ist.",
+					},
+					"manage": {
+						"title": "Managen",
+						"text": "Probleme, Aufgaben, Anforderungen, Einstellungen und Meetings, laufend betreut.",
+					},
+				},
+			},
+			"cases": {
+				"title": "Ergebnisse aus echten Projekten",
+				"intro": "Zwei Projekte haben wir aufgesetzt und gemanagt, eines umgesetzt.",
+				"implementationTag": "Umsetzung",
+				"labels": {
+					"challenge": "Die Ausgangslage",
+					"work": "Was wir getan haben",
+					"result": "Das Ergebnis",
+				},
+				"items": {
+					"forecasting": {
+						"title": "Ein System für Finanzprognosen",
+						"challenge": `Ein KI-Prototyp, ein erster Pilotkunde und ein bereits aufgebautes Entwicklungsteam
+							in Indien – aber kein Plan, der aus der Idee für eine Forecasting-Plattform ein System machte, das sich bauen lässt.`,
+						"work": `Die Projektmanagement-Tools aufgesetzt, die Idee zu einem System geplant und die Arbeit
+							mit dem Team erstellt, verteilt und gemanagt. Als die Prognose-Engine Budget und Zeitplan
+							gefährdet hat, sind wir eingesprungen und haben sie selbst gebaut.`,
+						"result": "Der Kunde hatte wieder Luft für parallele Projekte und neue Kunden.",
+					},
+					"jobs": {
+						"title": "Auftragsextraktion aus E-Mails",
+						"challenge": "Aufträge kamen per E-Mail und wurden von Hand ins Auftragssystem übertragen: langsam und fehleranfällig.",
+						"work": `Ein System, das Aufträge aus eingehenden E-Mails in Google Sheets und ein eigenes
+							Auftragssystem überträgt.`,
+						"result": `Mehr Aufträge, Fehler praktisch auf null, und Zeit, Sonderaufträge persönlich zu betreuen,
+							was die Kundenbindung verbessert hat.`,
+					},
+					"crm": {
+						"title": "Integrationen für eine CRM-Plattform",
+						"challenge": `Eine Plattform, die Kunden vom ersten Kontakt bis zum Abschluss und weiter durch den
+							Funnel begleitet, brauchte Outreach und PersistIQ als Integrationen und eine Visualisierung des Funnels.`,
+						"work": "Die Integrationen für Outreach und PersistIQ und die Funnel-Visualisierung gebaut und getestet.",
+						"result": "Die zentrale Funnel Visualisierung bringt jedem Kunden Mehrwert, was die Kundenbindung verbesserte.",
+					},
+				},
+			},
+			"process": {
+				"title": "So funktioniert es",
+				"steps": {
+					"call": {
+						"title": "Strategiegespräch buchen",
+						"text": "Wir sprechen über Ihr Projekt, was es erreichen soll und wo es hakt.",
+					},
+					"plan": {
+						"title": "Einschätzung und Plan erhalten",
+						"text": "Wir ermitteln den aktuellen Stand und die Lösungen und erstellen Zeitplan und Architektur.",
+					},
+					"implement": {
+						"title": "Tools werden umgesetzt",
+						"text": "Wir richten die vereinbarten Tools ein, verbinden sie, schulen Ihr Team und legen die Aufgaben an.",
+					},
+					"manage": {
+						"title": "Das Projekt wird gemanagt",
+						"text": "Wir übernehmen das Tagesgeschäft – Aufgaben, Probleme, Einstellungen und Kosten – mit einem wöchentlichen Termin und einem Statusbericht.",
+					},
+				},
+			},
+			"packages": {
+				"title": "Was enthalten ist",
+				"intro": `Wir managen Ihr Projekt, mit einem wöchentlichen Termin, der Sie auf dem Laufenden hält –
+					das Aufsetzen und die Wahl der richtigen Tools gehören dazu.`,
+				"caption": "Was das Paket enthält",
+				"featureLabel": "Enthalten",
+				"included": "Enthalten",
+				"notIncluded": "Nicht enthalten",
+				"priceLabel": "Preis",
+				"management": {
+					"name": "Project Management",
+					"summary": "Ihr Projekt, gemanagt – Setup und Tools inklusive.",
+					"fit": "Mit einem wöchentlichen Termin, der Sie auf dem Laufenden hält.",
+					"price": "Setup zum Festpreis, danach monatlich oder stundenweise",
+				},
+				"rows": {
+					"assessment": "Projekteinschätzung",
+					"architecture": "Systemarchitektur und Arbeitspakete",
+					"timeline": "Zeitplan und Budget zum Steuern",
+					"tools": "Die richtigen Tools, eingerichtet und verbunden",
+					"onboarding": "Onboarding für Sie und Ihr Team",
+					"consulting": "Technik- und Personalberatung",
+					"translation": "Eine Ansprechperson, die zwischen Technik und Geschäft übersetzt",
+					"dayToDay": "Projektmanagement im Tagesgeschäft",
+					"meetings": "Ein wöchentlicher Termin statt vieler Meetings",
+					"reports": "Statusberichte",
+					"issues": "Problembehandlung und Kostenkontrolle",
+				},
+			},
+			"faq": {
+				"title": "Fragen",
+				"items": {
+					"software": {
+						"question": "Funktioniert das mit unserer bestehenden Software?",
+						"answer": "Ja. Wir beginnen mit den Tools, die Sie bereits nutzen, und bauen darauf auf.",
+					},
+					"knowledge": {
+						"question": "Brauchen wir technisches Wissen?",
+						"answer": "Nein. Alles wird so erklärt, dass die richtige Information auch richtig verstanden wird.",
+					},
+					"duration": {
+						"question": "Wie lange dauert die Umsetzung?",
+						"answer": `Das Management läuft fortlaufend. Das Aufsetzen des Projekts gehört dazu und dauert meist ein bis
+							zwei Wochen, schneller, wenn wir die nötigen Informationen bekommen, sobald wir sie brauchen. Die Idee
+							gemeinsam zu schärfen dauert länger.`,
+					},
+					"consulting": {
+						"question": "Ist die Beratung inklusive?",
+						"answer": "Ja. Technik- und Personalberatung ist Teil des Managements.",
+					},
+					"handover": {
+						"question": "Können andere mit dem System arbeiten?",
+						"answer": `Ja. Wir bauen das Setup so und schulen Ihr Team so darauf ein, dass Ihre Führungskräfte
+							einspringen und neue Mitarbeitende selbst einarbeiten können.`,
+					},
+					"breaks": {
+						"question": "Was passiert, wenn etwas nicht mehr funktioniert?",
+						"answer": `Sie können sich jederzeit an uns wenden. Mit unserem Standard-Setup informieren wir Sie
+							außerdem über Probleme, auf die andere Kunden stoßen, und helfen Ihnen, die Lösung umzusetzen.`,
+					},
+					"smallBusiness": {
+						"question": "Passt das auch für ein junges Startup?",
+						"answer": `Ja, genau dafür ist es gedacht. Auch ein junges Startup ohne großes eigenes Team sollte Software
+							auf Weltklasseniveau bauen können.`,
+					},
+					"involvement": {
+						"question": "Wie viel Einsatz braucht es von unserem Team?",
+						"answer": "So viel Sie möchten. Es genügt aber, einmal pro Woche mit uns zu sprechen – den Rest erledigen wir.",
+					},
+					"pricing": {
+						"question": "Wie wird der Service abgerechnet?",
+						"answer": `Das Setup, bis zu {weeks} Wochen, ist ein Festpreis. Das Management danach wird monatlich
+							oder nach Stunden abgerechnet, je nachdem, was besser zu Ihrem Projekt passt.`,
+					},
+					"call": {
+						"question": "Was passiert im Gespräch?",
+						"answer": `Wir lernen das Projekt kennen, das Sie im Kopf haben, und ob und wie wir am besten helfen
+							können. Wenn wir zusammenarbeiten, legen wir sofort los.`,
+					},
+				},
+			},
+			"finalCta": {
+				"title": "Finden Sie heraus, wie Ihr Projekt stark ins Ziel kommt.",
+				"intro": "Im kostenlosen Strategiegespräch bekommen Sie:",
+				"items": {
+					"assessment": "Eine kurze Einschätzung, wo Ihr Projekt steht",
+					"recommendations": "Praktische Empfehlungen zu Technologie und Projektstruktur",
+					"nextSteps": "Klare nächste Schritte, ob Sie mit uns arbeiten oder nicht",
+				},
+				"note": "Für KI- und Software-Startups mit einem Softwareprojekt im Blick. Kostenlos und unverbindlich.",
+			},
+			"booked": {
+				"title": "Ihr Gespräch ist gebucht.",
+				"intro": "Vielen Dank. Die Bestätigung und die Kalendereinladung sind auf dem Weg in Ihr Postfach.",
+				"prepareTitle": "Damit Sie das Meiste aus dem Gespräch holen",
+				"prepare": `<ul>
+					<li>Ein paar Sätze zu Ihrer Idee oder einen Link zu Ihrem Prototyp</li>
+					<li>Was das Projekt erreichen soll, und bis wann</li>
+					<li>Die Tools und Leute, die Sie bereits haben</li>
+				</ul>`,
+				"change": "Sie müssen den Termin verschieben? Nutzen Sie den Link in Ihrer Bestätigungs-E-Mail.",
+				"back": "Zurück zu Project Management",
+			},
+		},
+		// /development-integrated-design – formell ("Sie") wie /project-management. Was beide Seiten wortgleich sagen, steht nur dort.
+		"designAgencies": {
+			"name": "Development integrated Design",
+			"subline": "Entwicklung für Designagenturen",
+			"meta": {
+				"title": "Entwicklung für Designagenturen | Zentru Systems",
+				"description": "Wir helfen Designagenturen, Entwicklungsleistungen für mehr Umsatz aufzusetzen und zu managen – mit einem Prozess, der dem Design folgt.",
+			},
+			// Nicht auf der Seite zu sehen: llms.txt und die strukturierten Daten
+			"seo": {
+				"summary": `Wir helfen Designagenturen, ihre Entwicklungsleistungen für mehr Umsatz aufzusetzen und zu managen –
+					mit designfreundlichen Systemen und Tools und nur einem wöchentlichen Update zu Entscheidungen und
+					Fortschritt, um alles andere kümmern wir uns. So können sie sich aufs Designen konzentrieren.`,
+				"audience": "Designagenturen",
+				"llmsTxt": "Dieser Service als llms.txt",
+			},
+			"hero": {
+				"eyebrow": "Development integrated Design<audience> · für Designagenturen</audience>",
+				"headline": "Wir helfen Designagenturen, ihre Entwicklungsleistungen aufzusetzen und zu managen.",
+				"sub": `Für mehr Umsatz, mit den Kunden, für die Sie bereits gestalten. Unsere Systeme und Tools sind
+					designfreundlich: Der Prozess folgt Ihrem Designprozess, statt gegen ihn zu arbeiten. Sie bekommen ein
+					wöchentliches Update zu Entscheidungen und Fortschritt, um alles andere kümmern wir uns – damit Sie sich
+					aufs Designen konzentrieren können.`,
+				"note": "Kostenlos und unverbindlich. Sie erhalten eine kurze Einschätzung, wie Entwicklung zu Ihrer Agentur passt.",
+			},
+			"proof": {
+				"label": "Aktuelle Projekte",
+				"items": {
+					"finance": {
+						"title": "UI/UX für Finanzprognosen",
+						"text": "Konzipiert, gestaltet und umgesetzt, mit Animationen, Farben und gestalterischen Akzenten",
+					},
+					"funnel": {
+						"title": "Funnel-Visualisierung",
+						"text": "Das Herzstück einer CRM-Plattform, mit Mehrwert für jeden ihrer Kunden",
+					},
+				},
+			},
+			"problem": {
+				"title": "Ein übergebenes Design ist übergebener Umsatz.",
+				"intro": `Ihre Kunden brauchen ihre Designs umgesetzt. Ist Entwicklung nicht Teil Ihres Angebots, geht dieser
+					Teil des Projekts woanders hin – und sie selbst anzubieten braucht einen Prozess, Tools und Leute, die
+					erst einmal da sein müssen.`,
+				"items": {
+					"handoff": {
+						"title": "Umsatz, der bei der Übergabe endet",
+						"text": "Das Design ist fertig, die Umsetzung geht an jemand anderen, und der Umsatz mit ihr.",
+					},
+					"process": {
+						"title": "Ein Prozess, der gegen das Design arbeitet",
+						"text": "Entwicklung folgt eigenen Regeln und Prozessen.",
+					},
+					"time": {
+						"title": "Gestalten statt programmieren",
+						"text": "Großartige Designs zu entwickeln ist schwer genug – sich zwischen Code und Design aufzureiben, hilft dabei nicht.",
+					},
+				},
+			},
+			"outcomes": {
+				"title": "Mehr Umsatz, ein Prozess, der passt, und Zeit fürs Design.",
+				"managementTag": "Mit Management",
+				"items": {
+					"revenue": {
+						"title": "Entwicklungsumsatz mit Kunden, die Sie schon haben",
+						"text": `Die Projekte Ihrer Kunden enden nicht beim Design: Sie bieten die Umsetzung mit an, und der
+							Umsatz bleibt bei Ihnen.`,
+					},
+					"process": {
+						"title": "Ein Prozess, der dem Design folgt",
+						"text": `Design hat seinen eigenen Prozess. Unserer folgt ihm, statt gegen ihn zu arbeiten – so gelingt
+							die Übersetzung vom Design ins Ergebnis viel besser.`,
+					},
+					"noTeam": {
+						"title": "Starten ohne Entwicklungsteam",
+						"text": `Wenn Sie möchten, setzen wir Ihre kleineren Projekte selbst um – so können Sie
+							Entwicklung anbieten, bevor Sie Entwickler haben.`,
+					},
+					"time": {
+						"title": "Ihre Woche zurück",
+						"text": `Wir übernehmen das Tagesgeschäft der Entwicklung. Ein wöchentliches Update zu Entscheidungen
+							und Fortschritt, um alles andere kümmern wir uns, damit Ihre Stunden ins Design gehen.`,
+					},
+				},
+				"evidence": `Ein Beispiel von weiter unten: Die Funnel-Visualisierung, die wir für eine CRM-Plattform gebaut
+					haben, bringt jedem ihrer Kunden Mehrwert, was die Kundenbindung der Plattform verbessert hat.`,
+			},
+			"solution": {
+				"title": "Eine Person zwischen Ihrem Design und seiner Umsetzung.",
+				"intro": `<p>Wir setzen die Entwicklungsleistungen Ihrer Agentur auf – Struktur, Prozess, Tools und Beratung –,
+					rund um die Art, wie Sie gestalten. Wenn Sie möchten, managen wir die Entwicklung auch für Sie und setzen
+					Ihre kleineren Projekte selbst um. Und wir übersetzen zwischen Design und Entwicklung, damit
+					aus einem Missverständnis keine Wochen Nacharbeit werden.</p>
+					<p>Unsere Expertise verbindet praktische Erfahrung in der Softwareentwicklung mit einer akademischen
+					Ausbildung – unsere Arbeit stützt sich auf Praxis wie Theorie.</p>`,
+				"ctaLine": "Ins Gespräch kommen, Einschätzung bekommen, Entwicklung anbieten.",
+				"stagesTitle": "Wie Ihre Entwicklungsleistung zusammenkommt",
+				"ongoing": "Optional, laufend",
+				"stages": {
+					"assess": {
+						"title": "Einschätzen",
+						"text": "Wo Ihre Agentur steht, wie Sie gestalten, und was die Entwicklung braucht, um hineinzupassen.",
+					},
+					"architecture": {
+						"title": "Strukturieren",
+						"text": "Eine Struktur für Ihre Entwicklungsleistung, gebaut rund um Ihren Designprozess.",
+					},
+					"tools": {
+						"title": "Tools",
+						"text": "Designfreundliche Tools auswählen, einrichten und verbinden, ausgehend von denen, die Sie nutzen.",
+					},
+					"onboarding": {
+						"title": "Onboarding",
+						"text": "Sie und Ihr Team lernen jedes Tool kennen, das für Sie neu ist.",
+					},
+					"manage": {
+						"title": "Managen",
+						"text": "Wenn Sie möchten: Entwicklung, Probleme, Aufgaben und Einstellungen, laufend betreut.",
+					},
+				},
+			},
+			"cases": {
+				"title": "Ergebnisse aus echten Projekten",
+				"designTag": "Design und Umsetzung",
+				"crmMediaAlt": "Die Funnel-Visualisierung der Plattform, von 258 kontaktierten Interessenten bis zu 2 Verkaufschancen",
+				"previous": "Zurück",
+				"next": "Weiter",
+				"items": {
+					"finance": {
+						"title": "Eine Oberfläche der nächsten Generation für Finanzprognosen",
+						"challenge": `Eine Plattform für Finanzprognosen brauchte eine Oberfläche, die mithält: eine UI/UX, wie es
+							sie in Finanztools noch nicht gab.`,
+						"work": `Ein Erlebnis der nächsten Generation für Finanztools konzipiert, gestaltet und umgesetzt, mit
+							durchdachten Animationen, Farben und gestalterischen Akzenten.`,
+						"result": "Durch dieses Design und den speziellen Prozess konnte der Kunde seine Preise erhöhen und dabei die Zufriedenheit steigern.",
+						"mediaAlt": "Die Oberfläche für Finanzprognosen",
+					},
+				},
+			},
+			"process": {
+				"title": "So funktioniert es",
+				"steps": {
+					"call": {
+						"title": "Strategiegespräch buchen",
+						"text": "Wir sprechen über Ihre Agentur, Ihre Kunden und wie Sie gestalten.",
+					},
+					"plan": {
+						"title": "Einschätzung und Plan erhalten",
+						"text": "Wir ermitteln, wie und wo die Entwicklung in Ihren Designprozess passt.",
+					},
+					"setup": {
+						"title": "Ihre Entwicklungsleistung wird aufgesetzt",
+						"text": "Wir richten die Tools ein, verbinden sie, schulen Ihr Team und integrieren den Prozess in Ihren. Zum Festpreis, Beratung inklusive.",
+					},
+					"options": {
+						"title": "Wenn Sie möchten: Management und Umsetzung",
+						"text": `Wir managen die Entwicklung mit einem wöchentlichen Update zu Entscheidungen und Fortschritt und
+							setzen Ihre kleineren Projekte um. Management können Sie jederzeit dazunehmen.`,
+					},
+				},
+			},
+			"packages": {
+				"title": "Was enthalten ist",
+				"intro": `Das Setup ist das Angebot: Ihre Entwicklungsleistung, zum Festpreis aufgesetzt, Beratung inklusive.
+					Management können Sie jederzeit dazunehmen. Die Umsetzung Ihrer kleineren Projekte wird
+					gesondert abgerechnet, weil sie vom Projekt Ihres Kunden abhängt.`,
+				"caption": "Was die Pakete enthalten",
+				"developmentRows": "Management der Entwicklung selbst",
+				"setup": {
+					"tag": "Standard",
+					"name": "Setup",
+					"summary": "Ihre Entwicklungsleistung, aufgesetzt rund um Ihren Designprozess.",
+					"fit": "Für Agenturen, die die Entwicklung selbst führen, mit der richtigen Struktur und den richtigen Tools.",
+					"price": "Festpreis, Beratung inklusive",
+				},
+				"management": {
+					"tag": "Upgrade",
+					"name": "Setup + Management",
+					"summary": "Ihre Entwicklungsleistung, aufgesetzt und gemanagt.",
+					"fit": "Mit einem wöchentlichen Update zu Entscheidungen und Fortschritt, um alles andere kümmern wir uns.",
+					"price": "Setup zum Festpreis, danach monatlich oder stundenweise",
+				},
+				"rows": {
+					"assessment": "Einschätzungsbericht",
+					"architecture": "Struktur für Ihre Entwicklungsleistung",
+					"process": "Ein Entwicklungsprozess, der Ihrem Designprozess folgt",
+					"tools": "Designfreundliche Tools, eingerichtet und verbunden",
+					"onboarding": "Onboarding für Sie und Ihr Team",
+					"consulting": "Technik- und Personalberatung",
+					"translation": "Eine Ansprechperson, die zwischen Design und Entwicklung übersetzt",
+					"dayToDay": "Management der Entwicklung im Tagesgeschäft",
+					"meetings": "Ein wöchentliches Update zu Entscheidungen und Fortschritt",
+					"reports": "Statusberichte",
+					"issues": "Problembehandlung und Kostenkontrolle",
+				},
+			},
+			"faq": {
+				"title": "Fragen",
+				"items": {
+					"designProcess": {
+						"question": "Ändert das, wie wir gestalten?",
+						"answer": `Nein. Design hat seinen eigenen Prozess, und unsere Systeme und Tools folgen ihm, statt gegen
+							ihn zu arbeiten. Die Entwicklung passt sich an die Art an, wie Sie bereits arbeiten.`,
+					},
+					"implementation": {
+						"question": "Setzen Sie die Projekte selbst um?",
+						"answer": `Wenn Sie möchten, Ihre kleineren. Die Umsetzung wird gesondert abgerechnet, weil
+							sie vom Projekt Ihres Kunden abhängt.`,
+					},
+					"management": {
+						"question": "Müssen wir das Management abgeben?",
+						"answer": `Nein. Das Setup ist das Angebot, und Sie können die Entwicklung selbst führen. Wenn wir sie
+							managen sollen, können Sie das jederzeit dazunehmen.`,
+					},
+					"developers": {
+						"question": "Brauchen wir eigene Entwickler?",
+						"answer": "Nicht für den Anfang. Wir können Ihre kleineren Projekte umsetzen, während Ihre Entwicklungsleistung wächst.",
+					},
+					"revenue": {
+						"question": "Wie bringt das mehr Umsatz?",
+						"answer": `Die Projekte Ihrer Kunden enden nicht beim Design. Mit Entwicklung im Angebot setzen Sie um,
+							was Sie gestalten, für die Kunden, die Sie schon haben, statt diesen Teil des Projekts abzugeben.`,
+					},
+					"software": {
+						"question": "Funktioniert das mit unseren bestehenden Tools?",
+						"answer": "Ja. Wir beginnen mit den Tools, die Sie bereits nutzen, und bauen darauf auf.",
+					},
+					"knowledge": {
+						"question": "Brauchen wir technisches Wissen?",
+						"answer": "Nein. Alles wird so erklärt, dass die richtige Information auch richtig verstanden wird.",
+					},
+					"involvement": {
+						"question": "Wie viel Zeit kostet uns das?",
+						"answer": `So viel Sie möchten. Mit Management genügt es, einmal pro Woche mit uns zu sprechen – ein
+							Update zu Entscheidungen und Fortschritt –, den Rest erledigen wir.`,
+					},
+					"pricing": {
+						"question": "Wie wird der Service abgerechnet?",
+						"answer": `Das Setup ist ein Festpreis, ohne zeitliche Begrenzung, Beratung inklusive. Das Management,
+							falls Sie es dazunehmen, wird monatlich oder nach Stunden abgerechnet, je nachdem, was besser passt.
+							Die Umsetzung wird gesondert abgerechnet, weil sie vom Projekt Ihres Kunden abhängt.`,
+					},
+					"call": {
+						"question": "Was passiert im Gespräch?",
+						"answer": `Wir lernen Ihre Agentur, Ihre Kunden und Ihre Art zu gestalten kennen, und ob und wie wir am
+							besten helfen können. Wenn wir zusammenarbeiten, legen wir sofort los.`,
+					},
+				},
+			},
+			"finalCta": {
+				"title": "Finden Sie heraus, wie Entwicklung in Ihre Agentur passt.",
+				"intro": "Im kostenlosen Strategiegespräch bekommen Sie:",
+				"items": {
+					"assessment": "Eine kurze Einschätzung, wo Ihre Agentur steht",
+					"recommendations": "Praktische Empfehlungen zu Prozess, Tools und Struktur",
+					"nextSteps": "Klare nächste Schritte, ob Sie mit uns arbeiten oder nicht",
+				},
+				"note": "Für Designagenturen, die Entwicklung anbieten wollen. Kostenlos und unverbindlich.",
+			},
+			"booked": {
+				"prepare": `<ul>
+					<li>Ein paar Sätze zu Ihrer Agentur und wie Sie gestalten</li>
+					<li>Die Art von Projekten, die Ihre Kunden mitbringen</li>
+					<li>Die Tools und Leute, die Sie bereits haben</li>
+				</ul>`,
+				"back": "Zurück zu Development integrated Design",
+			},
 		},
 		"evar": {
 			"subline": "Spiele, weltraum Spiele",
 		},
-		"inTheFuture": "In Zukunft werden alle meine Felder hier sein.",
 	},
 	// always there, nav, footer general translations
 	"Always": {
 		// Nav
 		"products": "Produkte",
-		"fields": "Felder",
+		"services": "Services",
+		"aboutPage": "Über uns",
 		// Footer
-		"letsMeetAt": "Besuche mich auf",
+		"letsMeetAt": "Besuche uns auf",
 		"weAre": "Das ist",
 		"imprint": "Impressum",
-		"about": "Über mich",
+		"about": "Über uns",
 		"privacyPolicy": "Datenschutzerklärung",
 		"email": "E-Mail",
 		"valid": "valide",
 		"invalid": "ungültig",
+		"cookies": {
+			"label": "Cookie-Einwilligung",
+			"text": `Diese Seite nutzt Google Analytics, um zu verstehen, wie Besucher sie nutzen. Dabei werden Cookies
+				gesetzt, und es läuft nur, wenn Sie zustimmen. Anonyme, cookiefreie Statistiken von Vercel laufen in
+				jedem Fall.`,
+			"policy": "Datenschutzerklärung",
+			"accept": "Akzeptieren",
+			"decline": "Ablehnen",
+			"settings": "Cookie-Einstellungen",
+		},
 	},
 	//
 	"Signup": {
 		"share": "Teile, was du gefunden hast?",
-		"noticed": "Du wirst so bald wie möglich von mir hören.",
-		"multipleNotice": "Ich werde dir nicht zwei E-Mails senden, aber ich habe mir deine Begeisterung vorgemerkt!",
+		"noticed": "Du wirst so bald wie möglich von uns hören.",
+		"multipleNotice": "Wir werden dir nicht zwei E-Mails senden, aber wir haben uns deine Begeisterung vorgemerkt!",
 	},
 	//
 	"createdBy": "Designed und gebaut von Zentru Systems mit 🫀 ❤️"

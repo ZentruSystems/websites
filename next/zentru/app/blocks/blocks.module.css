@@ -1,0 +1,1010 @@
+/*
+	The visual language of the product pages, as blocks any page can compose: full-width bands that
+	alternate with `bg-l5`, flat cards, hairlines instead of shadows, and the accent only for small
+	markers.
+
+	Note that `base.css` gives every element `line-height: 1em` and only `p` gets a readable one back,
+	so running text sits in a `p` or sets its own line height.
+*/
+
+/* Set by every section-level block (Band, Hero, ProofBar, CtaBand) */
+.block {
+	/* The mint is only readable on dark – the theme defines the dark variant for light backgrounds */
+	--accent: var(--mutedPrimaryAccentColor);
+	--cardBg: var(--l5);
+}
+
+/* A card on a `bg-l5` band would disappear into it */
+.tinted {
+	--cardBg: var(--backgroundColor);
+}
+
+@media (prefers-color-scheme: dark) {
+	.block {
+		--accent: var(--primaryAccentColor);
+	}
+
+	.tinted {
+		--cardBg: var(--l6);
+	}
+}
+
+/* The shared theme defines no focus style, so keyboard focus would otherwise be the browser default or nothing */
+.block :focus-visible {
+	outline: 2px solid var(--foregroundColor);
+	outline-offset: 3px;
+}
+
+/*
+	Secondary text uses --l1, not --l2: --l2 is 50% grey, which is under 4:1 on white and fails
+	contrast at the sizes these are set in.
+*/
+.eyebrow {
+	font-family: var(--monoFont);
+	font-size: 0.7em;
+	font-weight: 300;
+	letter-spacing: 0.04em;
+	color: var(--l1);
+	margin-bottom: var(--smallPad);
+}
+
+.note {
+	font-size: 0.8em;
+	font-weight: 300;
+	color: var(--l1);
+	margin-top: var(--smallPad);
+}
+
+/* For text that a phone's narrow column can do without */
+@media screen and (max-width: 730px) {
+	.notOnPhone {
+		display: none;
+	}
+}
+
+.visuallyHidden {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	margin: -1px;
+	padding: 0;
+	overflow: hidden;
+	clip-path: inset(50%);
+	white-space: nowrap;
+	border: 0;
+}
+
+/* Hero */
+
+.hero {
+	padding-top: var(--bigPadding);
+	padding-bottom: var(--normalPadding);
+}
+
+.heroTitle {
+	font-size: min(calc(var(--largerFontSize) * 1.7), 11vw);
+	line-height: 1.08em;
+	color: var(--foregroundColor);
+	margin-bottom: var(--paddingUnit);
+	max-width: 22ch;
+}
+
+.lead {
+	max-width: 640px;
+	margin-bottom: var(--paddingUnit);
+}
+
+/* Proof bar – sits on the hero's band, under a hairline */
+
+.proofBar {
+	padding-bottom: var(--normalPadding);
+}
+
+.proofInner {
+	padding-top: var(--paddingUnit);
+	border-top: 1px solid var(--l4);
+}
+
+.proofList {
+	list-style: none;
+	margin: 0;
+
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr));
+	gap: var(--grid-gap);
+}
+
+/* Spelled out: base.css gives `li:not(:last-child)` a margin at the same specificity */
+.proofList li,
+.proofList li:not(:last-child) {
+	margin: 0;
+	padding-left: var(--smallPad);
+	border-left: 2px solid var(--accent);
+}
+
+.proofTitle {
+	font-weight: 400;
+	font-size: 0.9em;
+}
+
+.proofText {
+	font-size: 0.8em;
+	font-weight: 300;
+	color: var(--l1);
+}
+
+/* Band – a section with a heading, an optional intro and aside, and a body */
+
+.intro {
+	max-width: 68ch;
+}
+
+.bandHead {
+	align-self: start;
+}
+
+.aside {
+	align-self: start;
+}
+
+.bandBody {
+	margin-top: var(--paddingUnit);
+}
+
+.bandBody > * + * {
+	margin-top: var(--normalPadding);
+}
+
+/* A heading one level below the band's own */
+.subTitle {
+	font-size: var(--normalFontSize);
+	font-weight: 400;
+	line-height: calc(var(--normalFontSize) + 4px);
+	margin-bottom: var(--smallPad);
+}
+
+/* A portrait or still in a band's aside */
+.portrait {
+	display: block;
+	width: 100%;
+	max-width: 360px;
+	height: auto;
+	aspect-ratio: 4 / 5;
+	object-fit: cover;
+	border-radius: var(--borderRadius);
+	/* Reserved space, so nothing shifts while it loads */
+	background-color: var(--l5);
+}
+
+/* Emphasis inside running text, for the one line a section wants remembered */
+.highlight {
+	font-weight: 400;
+	padding-left: var(--smallPad);
+	border-left: 2px solid var(--accent);
+}
+
+/* Cards */
+
+.cards {
+	list-style: none;
+	margin: 0;
+	display: grid;
+	gap: var(--grid-gap);
+}
+
+.cols2 {
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.cols3 {
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.cols4 {
+	grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.card {
+	margin: 0;
+	padding: var(--paddingUnit);
+	border-radius: var(--borderRadius);
+	background-color: var(--cardBg);
+
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+}
+
+.card:not(:last-child) {
+	margin-bottom: 0;
+}
+
+.cardTitle {
+	font-size: var(--normalFontSize);
+	font-weight: 400;
+	line-height: calc(var(--normalFontSize) + 4px);
+	margin-bottom: calc(var(--paddingUnit) / 2);
+}
+
+.cardText ul {
+	margin-top: 0;
+}
+
+.cardText li {
+	margin-left: 1.1em;
+	font-weight: 200;
+	line-height: calc(var(--normalFontSize) * 1.4);
+}
+
+.tag {
+	font-family: var(--monoFont);
+	font-size: 0.7em;
+	font-weight: 300;
+	line-height: 1;
+	color: var(--l1);
+
+	padding: 5px 8px;
+	border: 1px solid var(--l3);
+	border-radius: 2px;
+	margin-bottom: var(--smallPad);
+}
+
+.tagAccent {
+	color: var(--accent);
+	border-color: var(--accent);
+}
+
+/* Title left, tag in the top right corner. A row rather than a corner absolutely placed: the
+   title keeps whatever width is left, so a long one wraps instead of running under the tag. */
+.cardHead {
+	width: 100%;
+	display: flex;
+	justify-content: space-between;
+	align-items: flex-start;
+	gap: var(--smallPad);
+}
+
+.cardHead .tag {
+	flex-shrink: 0;
+	margin-bottom: 0;
+}
+
+/* One column, so the tag beside the title would squeeze it into three words on three lines */
+@media screen and (max-width: 730px) {
+	.cardHead {
+		flex-wrap: wrap;
+	}
+
+	.cardHead .tag {
+		order: -1;
+		margin-left: auto;
+	}
+
+	.cardHead .cardTitle {
+		flex-basis: 100%;
+	}
+}
+
+/* At the foot of the card, level across a row however long each card's text is */
+.cardFoot {
+	margin-top: auto;
+	padding-top: var(--paddingUnit);
+}
+
+.cardFoot .tag {
+	display: inline-block;
+	margin-bottom: 0;
+}
+
+/* Steps – a numbered sequence, across on wide screens and down on narrow ones */
+
+.steps {
+	list-style: none;
+	margin: 0;
+	display: grid;
+	grid-template-columns: repeat(var(--count), minmax(0, 1fr));
+	gap: var(--grid-gap);
+}
+
+.step {
+	margin: 0;
+	padding-top: var(--smallPad);
+	border-top: 2px solid var(--l1);
+}
+
+.step:not(:last-child) {
+	margin-bottom: 0;
+}
+
+/* The stage that never finishes */
+.stepOngoing {
+	border-top-style: dashed;
+}
+
+.stepNumber {
+	display: block;
+	font-family: var(--monoFont);
+	font-size: 0.7em;
+	color: var(--l1);
+	margin-bottom: calc(var(--paddingUnit) / 3);
+}
+
+.step .tag {
+	display: inline-block;
+	margin-top: var(--smallPad);
+	margin-bottom: 0;
+}
+
+/* Comparison – before and after, paired row by row */
+
+/* Separate, not collapsed: collapsed cells ignore the radius the "after" column is drawn with */
+.comparison {
+	width: 100%;
+	/* Two short phrases per row read as a pair only while the columns stay close together */
+	max-width: 960px;
+	table-layout: fixed;
+	border-collapse: separate;
+	border-spacing: 0;
+}
+
+.comparison th {
+	text-align: left;
+	font-size: var(--normalFontSize);
+	font-weight: 400;
+	line-height: 1.3;
+	padding: var(--smallPad) var(--paddingUnit);
+}
+
+/* German compounds are longer than a phone's table column; hyphens need the page's `lang` */
+.comparison th,
+.comparison td,
+.packageTable th,
+.packageTable td {
+	hyphens: auto;
+	overflow-wrap: break-word;
+}
+
+.comparison td {
+	vertical-align: top;
+	font-weight: 200;
+	line-height: 1.4;
+	padding: calc(var(--paddingUnit) / 2) var(--paddingUnit);
+	border-top: 1px solid var(--l4);
+}
+
+.comparison .before {
+	color: var(--l1);
+}
+
+/* The "after" column is the one that's filled in */
+.comparison .after {
+	background-color: var(--cardBg);
+	font-weight: 300;
+}
+
+.comparison thead .after {
+	border-top-left-radius: var(--borderRadius);
+	border-top-right-radius: var(--borderRadius);
+}
+
+.comparison tbody tr:last-child .after {
+	border-bottom-left-radius: var(--borderRadius);
+	border-bottom-right-radius: var(--borderRadius);
+}
+
+/* A drawn check or dash in front of a line of text; its own line height, or `*` sets 1em */
+.marker {
+	display: flex;
+	gap: calc(var(--smallPad) / 1.5);
+	align-items: baseline;
+	line-height: 1.4;
+}
+
+/* Check and dash – drawn, so they take the theme's colours in both modes */
+
+.check,
+.dash {
+	flex: none;
+	display: inline-block;
+}
+
+.check {
+	width: 0.4em;
+	height: 0.75em;
+	margin-inline: 0.2em;
+	border: solid var(--accent);
+	border-width: 0 2px 2px 0;
+	transform: translateY(-0.1em) rotate(45deg);
+}
+
+.dash {
+	width: 0.7em;
+	height: 2px;
+	vertical-align: middle;
+	background-color: var(--l3);
+	transform: translateY(-0.25em);
+}
+
+/* Case studies */
+
+/* One row, however many there are – CaseStudies sets --count */
+.cases {
+	display: grid;
+	grid-template-columns: repeat(var(--count, 2), minmax(0, 1fr));
+	gap: var(--grid-gap);
+}
+
+.case {
+	padding: var(--paddingUnit);
+	border-radius: var(--borderRadius);
+	background-color: var(--cardBg);
+}
+
+/*
+	Under the title, as a label on the case: only as wide as its text, and close to the title it
+	qualifies. A block sized to fit rather than inline-block, so its negative margin collapses into
+	the title's and actually closes the gap – inline, the line box keeps the full margin.
+*/
+.case .tag {
+	width: fit-content;
+	margin-top: calc(var(--paddingUnit) / -4);
+	margin-bottom: 0;
+}
+
+.caseFacts {
+	margin: 0;
+}
+
+.caseFacts dt {
+	font-family: var(--monoFont);
+	font-size: 0.7em;
+	color: var(--l1);
+	margin-top: var(--paddingUnit);
+	margin-bottom: 6px;
+}
+
+.caseFacts dd {
+	margin: 0;
+}
+
+.result {
+	padding-left: var(--smallPad);
+	border-left: 2px solid var(--accent);
+}
+
+.result p {
+	font-weight: 400;
+}
+
+/* A case's media: one slide in view, the rest a swipe or a button away */
+
+.carousel {
+	position: relative;
+	margin-bottom: var(--paddingUnit);
+}
+
+.carouselTrack {
+	display: flex;
+	overflow-x: auto;
+	scroll-snap-type: x mandatory;
+	overscroll-behavior-x: contain;
+	scrollbar-width: none;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+	border-radius: var(--borderRadius);
+}
+
+.carouselTrack::-webkit-scrollbar {
+	display: none;
+}
+
+/* Two classes: base.css spaces every `li` but the last, and one class alone would lose to it */
+.carouselTrack .carouselSlide {
+	position: relative;
+	flex: 0 0 100%;
+	aspect-ratio: var(--ratio, 16 / 10);
+	margin: 0;
+	scroll-snap-align: start;
+	background-color: var(--l5);
+}
+
+.carouselSlide img,
+.carouselSlide video {
+	display: block;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+
+.carouselButtons {
+	position: absolute;
+	right: var(--smallPad);
+	bottom: var(--smallPad);
+	display: flex;
+	gap: 6px;
+}
+
+.carouselButton {
+	width: 32px;
+	height: 32px;
+	padding: 0;
+	border: 1px solid var(--l3);
+	border-radius: 50%;
+	background-color: rgb(from var(--backgroundColor) r g b / 0.8);
+	color: var(--foregroundColor);
+	font-size: 18px;
+	line-height: 1;
+	cursor: pointer;
+}
+
+.carouselButton:hover {
+	border-color: var(--l1);
+}
+
+.carouselButton:focus-visible,
+.carouselTrack:focus-visible {
+	outline: 2px solid var(--accent);
+	outline-offset: 2px;
+}
+
+/* Packages */
+
+.packageCards {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: var(--grid-gap);
+}
+
+.packageCard {
+	padding: var(--paddingUnit);
+	border-radius: var(--borderRadius);
+	border: 1px solid transparent;
+	background-color: var(--cardBg);
+
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+}
+
+/* The upgrade reads as the one that adds something, without competing with the call to action */
+.packageUpgrade {
+	border-color: var(--accent);
+}
+
+.packageName {
+	font-size: var(--largerFontSize);
+	font-weight: 200;
+	line-height: 1.15;
+	margin-bottom: var(--smallPad);
+}
+
+.packageSummary {
+	font-weight: 400;
+}
+
+.packageFit {
+	margin-top: var(--smallPad);
+}
+
+.packageTable {
+	width: 100%;
+	table-layout: fixed;
+	border-collapse: collapse;
+}
+
+.packageTable col:first-child {
+	width: 50%;
+}
+
+/* One package: nothing to compare, so the labels get the room and the checkmarks a narrow column */
+.packageTableSingle col:first-child {
+	width: 70%;
+}
+
+/* The narrow column only holds the package's name and price: break those between words, not inside them */
+.packageTableSingle thead th:not(:first-child),
+.packageTableSingle td {
+	hyphens: manual;
+}
+
+.packageTable th,
+.packageTable td {
+	padding: calc(var(--paddingUnit) / 2) var(--smallPad);
+	border-top: 1px solid var(--l4);
+	line-height: 1.4;
+}
+
+.packageTable thead th {
+	border-top: none;
+	font-weight: 400;
+	text-align: center;
+}
+
+.packageTable thead th:first-child,
+.packageTable tbody th,
+.packageTable tfoot th {
+	text-align: left;
+	font-weight: 200;
+}
+
+.packageTable td {
+	text-align: center;
+}
+
+.packageTable tfoot td,
+.packageTable tfoot th {
+	font-size: 0.8em;
+	font-weight: 300;
+	color: var(--l1);
+	vertical-align: top;
+}
+
+/* A heading across the table where the rows start to be about something else – set like the case labels */
+.packageTable .packageSection th {
+	padding-top: var(--paddingUnit);
+	font-family: var(--monoFont);
+	font-size: 0.7em;
+	font-weight: 300;
+	letter-spacing: 0.04em;
+	color: var(--l1);
+}
+
+/* FAQ */
+
+.faqItem {
+	border-top: 1px solid var(--l4);
+	max-width: 800px;
+}
+
+.faqItem:last-of-type {
+	border-bottom: 1px solid var(--l4);
+}
+
+.faqQuestion {
+	display: flex;
+	justify-content: space-between;
+	gap: var(--paddingUnit);
+	align-items: baseline;
+
+	padding-block: calc(var(--paddingUnit) / 1.5);
+	font-weight: 400;
+	line-height: 1.3;
+	cursor: pointer;
+	list-style: none;
+}
+
+.faqQuestion::-webkit-details-marker {
+	display: none;
+}
+
+.faqQuestion::after {
+	content: "+";
+	color: var(--l1);
+}
+
+.faqItem[open] .faqQuestion::after {
+	content: "–";
+}
+
+.faqAnswer {
+	padding-bottom: calc(var(--paddingUnit) / 1.5);
+	max-width: 68ch;
+}
+
+/* Final call to action – set apart by scale and space rather than by colour */
+
+.ctaBand {
+	padding-block: var(--bigPadding);
+	text-align: center;
+}
+
+.ctaBandTitle {
+	font-size: min(calc(var(--largerFontSize) * 1.4), 9vw);
+	line-height: 1.15em;
+	margin-bottom: var(--paddingUnit);
+	color: var(--foregroundColor);
+}
+
+.ctaBandInner {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+
+.checkList {
+	list-style: none;
+	margin: var(--paddingUnit) 0 var(--normalPadding);
+	display: grid;
+	gap: var(--smallPad);
+	text-align: left;
+}
+
+.checkList li,
+.checkList li:not(:last-child) {
+	margin: 0;
+	font-weight: 200;
+}
+
+/* The call to action button – larger than the theme's default, which is sized for secondary actions */
+
+.cta:global(.buttonPrimary) {
+	display: inline-block;
+	padding: 15px 24px;
+	font-size: 1em;
+	line-height: 1.2;
+}
+
+.ctaLarge:global(.buttonPrimary) {
+	padding: 20px 34px;
+	font-size: 1.15em;
+}
+
+/* Interaction – a lift under the pointer, and a focus that moves with the scroll */
+
+/*
+	The filled surfaces rise towards the pointer. `--near` is how close it is – PointerLift sets it
+	from the distance to the card, 1 once the pointer is on it – so hovering is not a state of its
+	own, just the top of the same ramp, and a card next to the one under the cursor lifts a little
+	with it. At 0 the shadow has no offset and no blur, which puts it exactly behind an opaque card.
+
+	The shadow is drawn from --foregroundColor the way base.css's pulsingShadow is, so it is a
+	shadow on light and a faint glow on dark. Behind `hover: hover`, or a phone keeps the lifted
+	state after a tap; the `:hover` rule is the floor if the script never runs.
+*/
+@media (hover: hover) {
+
+	.card,
+	.case,
+	.packageCard {
+		--near: 0;
+
+		transform: translateY(calc(var(--near) * -4px));
+		box-shadow:
+			hsl(from var(--foregroundColor) h s l / 0.12)
+			0
+			calc(var(--near) * 6px)
+			calc(var(--near) * 18px)
+			0;
+		/*
+			Half the usual, because this is not reacting to an event but following the pointer: at
+			the full duration the cards visibly trail behind it instead of answering to it.
+		*/
+		transition:
+			transform calc(var(--snappyDuration) / 2) var(--snappy),
+			box-shadow calc(var(--snappyDuration) / 2) var(--snappy);
+	}
+
+	.card:hover,
+	.case:hover,
+	.packageCard:hover {
+		--near: 1;
+	}
+}
+
+/*
+	How far the reader has gone through the steps, counted in steps – ScrollFocus overwrites it
+	each frame. 99 is "not running": without JS, and in the stacked layout below, every step stays
+	at full opacity.
+*/
+/*
+	Both are overwritten every frame by ScrollFocus. The values here are what the page looks like
+	before it hydrates, or if the script never runs: every step lit, and the pin where it rests once
+	the slow lane is behind it.
+*/
+.scrollTrack {
+	--focus: 99;
+	/*
+		1, not 0. Wrong for the part of the page before the slow lane – but by less: there the pin sits
+		--drift higher than it should and reaches a little into the content above, where 0 would leave
+		it --drift lower than it should after the lane, and sitting on the call to action.
+	*/
+	--progress: 1;
+	/* How far back a step is held before the focus reaches it – the one number to tune */
+	--waiting: 0.35;
+}
+
+/*
+	The slow lane. The track reserves `--hold` per step of extra scrolling and the pin sticks inside
+	it, rising by `--drift` over that stretch – so the section keeps moving, at --drift over the
+	reserve of the page's speed, instead of stopping dead. The drift has to stay under the reserve,
+	or the section would climb out of its own track and over what comes before it.
+
+	The pin is only as tall as its content, so what comes before and after stays on screen next to it.
+	Side-by-side layout only: stacked, the steps have the card stack instead, and neither runs for a
+	reader who asked for less movement.
+*/
+@media screen and (min-width: 1101px) and (prefers-reduced-motion: no-preference) {
+	.scrollTrack {
+		/*
+			The reserve minus the drift is spare space: it shows below the stages until the pin lets
+			go and above them after, so it is kept to 5vh however long the lane is. Stretching the
+			lane means raising both together, which starts the movement earlier and makes it gentler
+			rather than opening the section up.
+		*/
+		--hold: 4vh;
+		--drift: 15vh;
+		/*
+			What follows moves up by the drift – the pin ends the lane lifted by that much above its
+			own box, and would otherwise leave it empty under it – and by 3vh more, so the spare space
+			below reads as the band's gap narrowed rather than the section stopping short. That last
+			part has to stay under the band's own gap, or the stages end up on the call to action.
+		*/
+		--reclaim: calc(var(--drift) + 3vh);
+		margin-bottom: calc(-1 * var(--reclaim));
+	}
+
+	.scrollPin {
+		position: sticky;
+		/*
+			Where the movement starts; it ends --drift higher. Low, so it begins while the steps are
+			still lighting up rather than after – held higher, it read as starting late.
+		*/
+		top: calc(var(--nav-height) + 37vh);
+		/*
+			Lifted as it goes, not set low and released: set low, the section would come up the screen
+			--drift below its place, with that much empty space over it while the steps light up.
+		*/
+		transform: translateY(calc(var(--progress) * var(--drift) * -1));
+	}
+
+	/*
+		The reserved scrolling, as a real box. It cannot be padding on the track: a sticky element
+		is confined to its containing block's content box, so padding would leave it nothing to
+		stick through and the section would sail past at full speed.
+	*/
+	.scrollSpacer {
+		height: calc(var(--count) * var(--hold));
+	}
+}
+
+/* 0 before the focus reaches this step, 1 once it has, ramping across the step before it */
+.stepsFocus .step {
+	--reached: clamp(0, calc(var(--focus) - var(--index) + 1), 1);
+
+	opacity: calc(var(--waiting) + (1 - var(--waiting)) * var(--reached));
+	/* A small rise as it arrives, so the focus moving reads as movement and not only as brightness */
+	transform: translateY(calc((1 - var(--reached)) * 14px));
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+	.card,
+	.case,
+	.packageCard,
+	.card:hover,
+	.case:hover,
+	.packageCard:hover {
+		--near: 0;
+		transform: none;
+		box-shadow: none;
+		transition: none;
+	}
+
+	.stepsFocus .step {
+		opacity: 1;
+		transform: none;
+	}
+}
+
+@media screen and (max-width: 1100px) {
+
+	.cols3,
+	.cols4,
+	.cases {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+
+	/* An odd one out takes the whole row, rather than sitting alone in half of it */
+	.case:last-child:nth-child(odd) {
+		grid-column: 1 / -1;
+	}
+
+	.steps {
+		grid-template-columns: minmax(0, 1fr);
+		gap: var(--paddingUnit);
+	}
+
+	.step {
+		padding-top: 0;
+		padding-left: var(--paddingUnit);
+		border-top: none;
+		border-left: 2px solid var(--l1);
+	}
+
+	.stepOngoing {
+		border-left-style: dashed;
+	}
+
+	/*
+		Stacked, there is no "further along" to dim, so the sweep gives way to a stack in the other
+		sense: each step pins clear of the nav until the next one slides up and covers it. Equal
+		rows, or the step underneath would show below the one covering it.
+	*/
+	.stepsFocus {
+		grid-auto-rows: 1fr;
+		gap: var(--smallPad);
+	}
+
+	/* A positioned element, so each step paints over the one pinned before it without a z-index */
+	.stepsFocus .step {
+		position: sticky;
+		top: calc(var(--nav-height) + var(--smallPad));
+		padding: var(--paddingUnit);
+		border-radius: var(--borderRadius);
+		/* Opaque, or the covered step reads through it */
+		background-color: var(--cardBg);
+	}
+}
+
+@media screen and (max-width: 900px) {
+	.cases {
+		grid-template-columns: minmax(0, 1fr);
+	}
+}
+
+@media screen and (max-width: 730px) {
+	.hero {
+		padding-top: var(--normalPadding);
+	}
+
+	.heroTitle {
+		font-size: calc(var(--largerFontSize) * 1.15);
+	}
+
+	.cols2,
+	.cols3,
+	.cols4,
+	.packageCards {
+		grid-template-columns: minmax(0, 1fr);
+	}
+
+	.aside {
+		margin-top: var(--paddingUnit);
+	}
+
+	.comparison,
+	.packageTable {
+		font-size: 0.85em;
+	}
+
+	.comparison th {
+		font-size: inherit;
+	}
+
+	.comparison th,
+	.comparison td {
+		padding-inline: var(--smallPad);
+	}
+
+	.packageTable th,
+	.packageTable td {
+		padding-inline: 6px;
+	}
+
+	/* Two columns of names don't fit next to a 50% label column on a phone */
+	.packageTable col:first-child {
+		width: 46%;
+	}
+
+	/* A percentage can't guarantee the name fits on every phone: size its column to the name, the labels get the rest */
+	.packageTableSingle col:first-child {
+		width: auto;
+	}
+
+	.packageTableSingle col:last-child {
+		width: 7em;
+	}
+
+	.cta:global(.buttonPrimary),
+	.ctaLarge:global(.buttonPrimary) {
+		display: block;
+		width: 100%;
+		text-align: center;
+	}
+
+	/* The nav runs along the bottom here, so a pinned step has nothing to clear at the top */
+	.stepsFocus .step {
+		top: var(--smallPad);
+	}
+}

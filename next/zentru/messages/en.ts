@@ -19,7 +19,7 @@ export default {
 				"title": "Why .rec?",
 				"content": `<maxWidth>So you never lose that melody or song you have in your head. You record it,
 						only to realize later that you have no idea how you imagined the harmonies, the bass, the drums... to be.<br></br></maxWidth>
-						<maxWidth>Believe me, this happens to everyone – all the time. I know this pain, and that's exactly why I built .rec.<br></br></maxWidth>
+						<maxWidth>Believe us, this happens to everyone – all the time. We know this pain, and that's exactly why we built .rec.<br></br></maxWidth>
 						<maxWidth>Who is .rec for? – Anyone! Everyone who thinks supercharged voice-memos sound pretty great!</maxWidth>`
 			},
 			"section3": {
@@ -230,15 +230,15 @@ export default {
 				"screenshot": "System Settings → Privacy & Security → Accessibility, with SpeedSwitch enabled.",
 			},
 			"privacy": {
-				"title": "I value privacy — so I protect yours",
+				"title": "We value privacy — so we protect yours",
 				"intro": `That is how every Zentru Systems product is built, and SpeedSwitch is no exception. It watches
 					pointer movement to do its job and that is where it ends: it does not read what you type, does not record
 					your screen, and does not send your input anywhere.`,
-				"analytics": `What I do collect is anonymous product analytics — app launches, whether the key
+				"analytics": `What we do collect is anonymous product analytics — app launches, whether the key
 					actually got used, which settings people change. No account, no personal data, no device
-					fingerprint, no tracking across sites. It tells me whether the app is working for people, and
+					fingerprint, no tracking across sites. It tells us whether the app is working for people, and
 					nothing else.`,
-				"controlBeforeLink": "You can turn it off completely in Settings. The full detail is in my ",
+				"controlBeforeLink": "You can turn it off completely in Settings. The full detail is in our ",
 				"controlLinkLabel": "privacy policy",
 				"controlAfterLink": ".",
 			},
@@ -252,7 +252,7 @@ export default {
 					"refund": "{days}-day refund, just email",
 				},
 				"anchor": "Introductory price. The regular price is {regular, number, ::currency/EUR precision-integer}.",
-				"note": `If you need this for a tremor or motor-control reason and {price, number, ::currency/EUR} is a barrier, email me and I'll send
+				"note": `If you need this for a tremor or motor-control reason and {price, number, ::currency/EUR} is a barrier, email us and we'll send
 					you a licence.`,
 			},
 			"faq": {
@@ -302,7 +302,7 @@ export default {
 					"linux": {
 						"question": "Linux?",
 						"answer": `Not yet — whether it happens depends on how many people want it. Put your name down and
-							I'll let you know if it does.`,
+							we'll let you know if it does.`,
 					},
 				},
 			},
@@ -310,7 +310,7 @@ export default {
 			"linuxInterest": {
 				"pitch": "I'd be interested in a Linux version for {price, number, ::currency/EUR}",
 				"action": "Put me down",
-				"success": "Noted. I'll email you if a Linux version happens.",
+				"success": "Noted. We'll email you if a Linux version happens.",
 				"alreadySignedUp": "You were already on the list — noted again anyway.",
 				"error": "That didn't go through. Try again in a moment.",
 			},
@@ -393,58 +393,58 @@ export default {
 			"terms": {
 				"headline": "Terms and Conditions",
 				"lastUpdate": "Last updated: July 18, 2026",
-				"terms": `<p>Welcome to DialApp. These Terms and Conditions ("Terms") govern your use of my macOS application (the "App") and my associated web checkout services (the "Service"), operated by <b>Zentru Systems e.U.</b> ("me", "I", or "my").</p>
-					<p>By accessing or using my App and Service, you agree to be bound by these Terms. If you disagree with any part of the terms, you may not access the Service.</p>
+				"terms": `<p>Welcome to DialApp. These Terms and Conditions ("Terms") govern your use of our macOS application (the "App") and our associated web checkout services (the "Service"), operated by <b>Zentru Systems e.U.</b> ("we", "us", or "our").</p>
+					<p>By accessing or using our App and Service, you agree to be bound by these Terms. If you disagree with any part of the terms, you may not access the Service.</p>
 					<hr></hr>
 					<br></br>
 					<h3>1. Eligibility and Account</h3>
-					<p>To use my Service, you must be at least 16 years old (or the minimum age of digital consent in your jurisdiction). If you are under the legal age to form a binding contract, you represent that your parent or legal guardian has reviewed and agreed to these Terms on your behalf.</p>
+					<p>To use our Service, you must be at least 16 years old (or the minimum age of digital consent in your jurisdiction). If you are under the legal age to form a binding contract, you represent that your parent or legal guardian has reviewed and agreed to these Terms on your behalf.</p>
 					<p>You are responsible for maintaining the confidentiality of any account credentials used to access the Service and for restricting access to your macOS device.</p>
 					<br></br>
 					<h3>2. Subscriptions, Fees, and Payments</h3>
-					<p>My Service offers premium features via paid subscriptions or one-time purchases ("Paid Services").</p>
+					<p>Our Service offers premium features via paid subscriptions or one-time purchases ("Paid Services").</p>
 					<ul>
-							<li><p><strong>Billing Engine:</strong> Payments are processed via my third-party billing provider, RevenueCat Billing (utilizing Stripe as the underlying gateway). By initiating a purchase, you agree to provide accurate payment information and authorize recurring charges if applicable.</p></li>
+							<li><p><strong>Billing Engine:</strong> Payments are processed via our third-party billing provider, RevenueCat Billing (utilizing Stripe as the underlying gateway). By initiating a purchase, you agree to provide accurate payment information and authorize recurring charges if applicable.</p></li>
 							<li><p><strong>Automatic Renewal:</strong> Subscription plans automatically renew at the end of each billing cycle unless cancelled before the renewal date through your customer portal.</p></li>
-							<li><p><strong>Price Changes:</strong> I reserve the right to modify subscription fees. Any price changes will be communicated in advance, giving you the opportunity to cancel before the change takes effect.</p></li>
+							<li><p><strong>Price Changes:</strong> We reserve the right to modify subscription fees. Any price changes will be communicated in advance, giving you the opportunity to cancel before the change takes effect.</p></li>
 					</ul>
 					<br></br>
 					<h3>3. EU Right of Withdrawal (Compliance Statement)</h3>
 					<p>If you are a consumer residing in the European Union or European Economic Area (EEA), you generally have the right to withdraw from a digital purchase within 14 days without giving a reason under EU consumer law.</p>
-					<p><strong>Explicit Consent and Waiver:</strong> By purchasing a digital product or subscription through my Service and requesting immediate activation of the App’s premium features, you explicitly request the immediate performance of the contract. You acknowledge and agree that <strong>you lose your 14-day right of withdrawal</strong> once the digital content access is provisioned to your account via the RevenueCat system.</p>
+					<p><strong>Explicit Consent and Waiver:</strong> By purchasing a digital product or subscription through our Service and requesting immediate activation of the App’s premium features, you explicitly request the immediate performance of the contract. You acknowledge and agree that <strong>you lose your 14-day right of withdrawal</strong> once the digital content access is provisioned to your account via the RevenueCat system.</p>
 					<br></br>
 					<h3>4. License and Intellectual Property</h3>
-					<p>I grant you a limited, non-exclusive, non-transferable, revocable license to download, install, and use the App on compatible macOS devices strictly in accordance with these Terms.</p>
+					<p>We grant you a limited, non-exclusive, non-transferable, revocable license to download, install, and use the App on compatible macOS devices strictly in accordance with these Terms.</p>
 					<p>All intellectual property rights in the App, including but not limited to source code, user interface designs, visual designs, assets, and logos, are the exclusive property of <b>Zentru Systems e.U.</b>. You may not reverse engineer, decompile, or modify the App.</p>
 					<br></br>
 					<h3>5. Acceptable Use</h3>
-					<p>You agree not to use the App or Service for any unlawful purpose, to disrupt the security or performance of my systems, or to attempt unauthorized access to my billing data or other users' profiles.</p>
+					<p>You agree not to use the App or Service for any unlawful purpose, to disrupt the security or performance of our systems, or to attempt unauthorized access to our billing data or other users' profiles.</p>
 					<br></br>
 					<h3>6. Privacy and Data Protection</h3>
-					<p>Your privacy is important to me. My collection and processing of your personal data—including transaction identifiers processed via RevenueCat Billing—are governed strictly by my <strong>Privacy Policy</strong>, which complies with the General Data Protection Regulation (GDPR). Please review my Privacy Policy to understand your rights regarding data access, erasure, and portability.</p>
+					<p>Your privacy is important to us. Our collection and processing of your personal data—including transaction identifiers processed via RevenueCat Billing—are governed strictly by our <strong>Privacy Policy</strong>, which complies with the General Data Protection Regulation (GDPR). Please review our Privacy Policy to understand your rights regarding data access, erasure, and portability.</p>
 					<br></br>
 					<h3>7. Disclaimer of Warranties</h3>
-					<p>The App and Service are provided on an "AS IS" and "AS AVAILABLE" basis without warranties of any kind, either express or implied, including but not limited to the implied warranties of merchantability, fitness for a particular purpose, or non-infringement. I do not warrant that the App will be completely error-free or uninterrupted.</p>
+					<p>The App and Service are provided on an "AS IS" and "AS AVAILABLE" basis without warranties of any kind, either express or implied, including but not limited to the implied warranties of merchantability, fitness for a particular purpose, or non-infringement. We do not warrant that the App will be completely error-free or uninterrupted.</p>
 					<br></br>
 					<h3>8. Limitation of Liability</h3>
 					<p>To the maximum extent permitted by applicable law, <b>Zentru Systems e.U.</b> shall not be liable for any indirect, incidental, special, consequential, or punitive damages, including loss of profits, data, or goodwill, arising out of your use or inability to use the App.</p>
 					<br></br>
 					<h3>9. Termination</h3>
-					<p>I reserve the right to terminate or suspend your access to the Paid Services or the App immediately, without prior notice or liability, if you breach these Terms.</p>
+					<p>We reserve the right to terminate or suspend your access to the Paid Services or the App immediately, without prior notice or liability, if you breach these Terms.</p>
 					<br></br>
 					<h3>10. Governing Law and Jurisdiction</h3>
 					<p>These Terms shall be governed and construed in accordance with the laws of Austria, without regard to its conflict of law provisions.</p>
 					<p>Any disputes arising under or in connection with these Terms shall be subject to the exclusive jurisdiction of the courts located in Klagenfurt, Austria.</p>
 					<br></br>
-					<h3>11. Contact Me</h3>
-					<p>If you have any questions about these Terms, please contact me at:</p>
+					<h3>11. Contact Us</h3>
+					<p>If you have any questions about these Terms, please contact us at:</p>
 					<p>Email: <mailLink>service@zentru.systems</mailLink></p>`
 			},
 			"privacyPolicy": {
 				"headline": "Privacy Policy",
 				"lastUpdate": "July 18, 2026",
-				"policy": `<p>This Privacy Policy explains how <b>Zentru Systems e.U.</b> ("I", "me", or "my") collects, uses, and protects your personal data when you use my macOS application (the "App") and my associated web checkout services (the "Service").</p>
-					<p>I am committed to processing your data in compliance with the General Data Protection Regulation (GDPR) and other applicable data protection laws.</p>
+				"policy": `<p>This Privacy Policy explains how <b>Zentru Systems e.U.</b> ("we", "us", or "our") collects, uses, and protects your personal data when you use our macOS application (the "App") and our associated web checkout services (the "Service").</p>
+					<p>We are committed to processing your data in compliance with the General Data Protection Regulation (GDPR) and other applicable data protection laws.</p>
 					<hr></hr>
 					<br></br>
 					<h3>1. Data Controller</h3>
@@ -457,32 +457,32 @@ export default {
 					</p>
 					<br></br>
 					<h3>2. Data Stored Locally on Your Device</h3>
-					<p>I strongly believe in data minimization. Any data you knowingly create inside the App—including your application settings, preferences, and local configurations—is stored <b>strictly locally on your macOS device</b>.</p>
+					<p>We strongly believe in data minimization. Any data you knowingly create inside the App—including your application settings, preferences, and local configurations—is stored <b>strictly locally on your macOS device</b>.</p>
 					<ul>
 							<li><p>This data never leaves your machine.</p></li>
-							<li><p>I do not operate external application servers, databases, or cloud syncing mechanisms to store your configuration data.</p></li>
+							<li><p>We do not operate external application servers, databases, or cloud syncing mechanisms to store your configuration data.</p></li>
 					</ul>
 					<br></br>
 					<h3>3. Data Collected Externally (RevenueCat Billing & Analytics)</h3>
-					<p>The only data collected externally is transaction and performance data managed by my third-party infrastructure partner, <b>RevenueCat, Inc.</b> (which utilizes <b>Stripe, Inc.</b> as the underlying payment gateway). This occurs when you interact with my web checkout or activate premium features.</p>
+					<p>The only data collected externally is transaction and performance data managed by our third-party infrastructure partner, <b>RevenueCat, Inc.</b> (which utilizes <b>Stripe, Inc.</b> as the underlying payment gateway). This occurs when you interact with our web checkout or activate premium features.</p>
 					<br></br>
 					<h4>A. RevenueCat Billing (Transaction Data)</h4>
 					<p>When you subscribe or make a purchase, the following information is processed:</p>
 					<ul>
 							<li><p><b>Identifiers:</b> Email address (required to generate your receipt and access your billing customer portal) and an alphanumeric App User ID generated by the App.</p></li>
-							<li><p><b>Payment Data:</b> Subscription status, purchase history, transaction dates, and country/zip code. <em>Note: Full credit card numbers are handled directly by Stripe and are never visible to or stored by me.</em></p></li>
+							<li><p><b>Payment Data:</b> Subscription status, purchase history, transaction dates, and country/zip code. <em>Note: Full credit card numbers are handled directly by Stripe and are never visible to or stored by us.</em></p></li>
 							<li><p><b>Legal Basis under GDPR:</b> Art. 6(1)(b) GDPR – Performance of a contract (necessary to process your payment and deliver the premium features you purchased).</p></li>
 					</ul>
 					<br></br>
 					<h4>B. RevenueCat Analytics</h4>
-					<p>To ensure system stability, analyze conversion flows, and prevent fraudulent subscription usage, I utilize RevenueCat's analytics tools.</p>
+					<p>To ensure system stability, analyze conversion flows, and prevent fraudulent subscription usage, we utilize RevenueCat's analytics tools.</p>
 					<ul>
 							<li><p><b>Data Processed:</b> Device characteristics (macOS version, hardware model), coarse geographic location derived from IP address (country level), and purchase lifecycle events (e.g., trial starts, renewals, cancellations).</p></li>
-							<li><p><b>Legal Basis under GDPR:</b> Art. 6(1)(f) GDPR – Legitimate interests (my operational interest in optimizing my commercial service, debugging product failures, and maintaining app security).</p></li>
+							<li><p><b>Legal Basis under GDPR:</b> Art. 6(1)(f) GDPR – Legitimate interests (our operational interest in optimizing our commercial service, debugging product failures, and maintaining app security).</p></li>
 					</ul>
 					<br></br>
 					<h3>4. Third-Party Data Processors</h3>
-					<p>I share the minimum required data with the following processors to operate my billing architecture:</p>
+					<p>We share the minimum required data with the following processors to operate our billing architecture:</p>
 					<ul>
 							<li><p><b>RevenueCat, Inc.</b> (Data infrastructure provider located in the USA). Data transfers to the US are secured via standard contractual clauses (SCCs) or verified frameworks approved by the European Commission.</p></li>
 							<li><p><b>Stripe, Inc.</b> (Payment gateway provider). Handles direct financial processing under strict PCI-DSS security standards.</p></li>
@@ -501,49 +501,46 @@ export default {
 							<li><p><b>Right to Rectification:</b> You can update your billing details via the self-service customer portal.</p></li>
 							<li><p><b>Right to Erasure ("Right to be Forgotten"):</b> You can request the deletion of your billing profile, subject to statutory retention limits.</p></li>
 							<li><p><b>Right to Data Portability:</b> You can request your transaction data in a structured, machine-readable format.</p></li>
-							<li><p><b>Right to Object:</b> You can object to data processing executed under my legitimate interests.</p></li>
+							<li><p><b>Right to Object:</b> You can object to data processing executed under our legitimate interests.</p></li>
 					</ul>
-					<p>To exercise any of these rights, please contact me at <mailLink>service@zentru.systems</mailLink>. You also retain the right to lodge a formal complaint with your local Data Protection Authority.</p>
+					<p>To exercise any of these rights, please contact us at <mailLink>service@zentru.systems</mailLink>. You also retain the right to lodge a formal complaint with your local Data Protection Authority.</p>
 					<br></br>
 					<h3>7. Changes to This Policy</h3>
-					<p>I reserve the right to modify this Privacy Policy at any time. Any changes will be published directly on this page with an updated "Last Updated" timestamp.</p>`
+					<p>We reserve the right to modify this Privacy Policy at any time. Any changes will be published directly on this page with an updated "Last Updated" timestamp.</p>`
 			}
 		},
 	},
 	"Main": {
-		"because1": "Because I don’t like how Companies treat their Customers.",
-		"because2": "Because I don’t like bad design.",
-		"because3": "Because I <span>love</span> really good.",
+		"because1": "Because we want customers to be treated well.",
+		"because2": "Because we care about good design.",
+		"because3": "Because we <span>love</span> really good.",
 
-		"weBelieve": `I believe that whatever I do, I should do it really good.<br></br>
-			I believe this, because I strive for the thoughtfulness and sustainable design of the past.<br></br>
+		"weBelieve": `We believe that whatever we do, we should do it really good.<br></br>
+			We believe this, because we strive for the thoughtfulness and sustainable design of the past.<br></br>
 			<br></br>
-			Just think of all the timeless designs we got – that’s what I love.<br></br>
-			<span>As {quoteer} put it</span>`,
+			Just think of all the timeless designs we got – that’s what we love.<br></br>
+			<span>{quoteer, select, us {As we put it} other {As {quoteer} put it}}</span>`,
 		"timelessStark": "Timeless design is the only design that can be sustainable and the only design we should focus on",
 		"timelessWe": "No unnecessary features, no compromises—just well-executed systems that do exactly what they should, nothing more, nothing less.",
 
-		"weFocusOn": `I focus on what you feel, not how I deliver that feeling, just making sure you get more of it.<br></br>
+		"weFocusOn": `We focus on what you feel, not how we deliver that feeling, just making sure you get more of it.<br></br>
 							<br></br>
 							The undescribable feeling of using a product that is <i>really good</i>.`,
 
-		"checkOutAllOther": "Check out all my Projects from all my Fields",
-
-		// The About section on the home page. Anchored at #about, linked from the footer.
+		// The About section at the end of /about. Anchored at #about, linked from the footer.
 		"about": {
 			"title": "About me",
 			"body": `<p>I am Felix, a developer, musician, design lover and a person that loves to make things
 				happen.</p>
 				<p>To me doing cool things with cool people is the best I can do.</p>
 				<p>And while doing that I like to do things "really good", to me that means that I always think about
-				the environment, how people will use my products, and what would be the best choice, not for me and my
-				company, but for everyone.</p>`,
-			"findMe": "You can find me and Zentru Systems on LinkedIn GitHub and Instagram:",
+				what would be a good balance to achieve the goals we set, how people will use my products, and what would
+				be the best choice, not for me and my company, but for everyone.</p>`,
+			"findMe": "You can find me and Zentru Systems on LinkedIn and GitHub:",
 			// Names the row each set of icons belongs to – the icons alone cannot say whose they are
 			"mineLabel": "Me",
 			"zentruLabel": "Zentru Systems",
-			"closing": `<p>I am just starting out and so I would love you to enjoy the products I make, if you ever
-				need any support, have a feature request or just want to chat, you can reach me there or via
+			"closing": `<p>If you ever need any support, you can reach me there or via
 				<mailLink>service@zentru.systems</mailLink></p>`,
 		},
 	},
@@ -551,7 +548,7 @@ export default {
 		"digitalExperiences": {
 			"name": "Digital Experiences",
 			"subline": "Useful, beautiful, emotional – an experience",
-			"headline-p1": "I can help you making your ",
+			"headline-p1": "We can help you making your ",
 			"headline-p2/1": "product",
 			"headline-p2/2": "project",
 			"headline-p3": "an <span>experience</span>.",
@@ -559,11 +556,11 @@ export default {
 				`<p>To make customers feel what you mean.</p>
 						<br></br>
 						<br></br>
-						<p>My expertise contains: User interface design, Sonic design, Scoring and Music production</p>
+						<p>Our expertise contains: User interface design, Sonic design, Scoring and Music production</p>
 						<br></br>
 						<br></br>
 						<p>Physical soul for the digital world.</p>
-						<p>Many things I love are in the physical world, I want to provide that character and soul for digital things as well</p>`,
+						<p>Many things we love are in the physical world, we want to provide that character and soul for digital things as well</p>`,
 			"ui": {
 				"headline": "User Interfaces",
 				"text": `<p>Apps, Websites and Game interfaces, designed to solve problems, designed to be an experience.</p>`,
@@ -571,38 +568,642 @@ export default {
 			"sonicDesign": {
 				"headline": "Sonic design",
 				"text":
-					`<p>I make sound effects, sweeping soundscapes and music in harmony to convey the right feelings.
+					`<p>We make sound effects, sweeping soundscapes and music in harmony to convey the right feelings.
 						<br></br>
 						<br></br>
 						Video scores for film, animation and advertising
 					</p>`,
 			},
+			"reference": {
+				"headline": "Reference: Tape Player",
+				"text": `<p>True to the soul tape emulation, not only in sound, but also interaction and noise. Built for use and
+					music production.</p>`,
+				"images": {
+					"player": "Tape Player: a cassette deck window playing Autumn Leaves, with reels, VU meters and a spectrum analyser",
+					"fx": "Tape Player FX in its dark skin: a cassette, tape types, and the character and master controls",
+					"fxPlatinum": "Tape Player FX in its light Platinum skin",
+				},
+			},
+		},
+		// /project-management – the page has one job: a booked strategy call
+		"projectBootstrap": {
+			// The card on /fields
+			"name": "Project Management",
+			"subline": "On budget, on time, fewer meetings",
+			"meta": {
+				"title": "Project Management for AI and Software Startups | Zentru Systems",
+				// Search results cut this off at ~160 characters
+				"description": "We get AI and software startups from idea or prototype to production: requirements, architecture, timeline and execution, with one weekly update.",
+			},
+			// Not shown on the page: llms.txt and the structured data
+			"seo": {
+				"summary": `We help AI and software startups get their ideas and prototypes to production, time- and
+					cost-efficiently, by extracting requirements, architecture and timeline, then managing execution and team
+					decisions end to end – with one weekly decision and progress update and everything else handled, so they can
+					focus on the important parts.`,
+				"audience": "AI and software startups",
+				"area": `In person in Vienna and across Austria, remote everywhere else. We know the DACH region and the EU
+					best, and work with clients anywhere.`,
+				"links": "Links",
+				"page": "The full page",
+				"otherLanguage": "Deutsche Version",
+				"email": "Email",
+			},
+			"hero": {
+				// <audience> is left out on a phone, where the headline right below already says it
+				"eyebrow": "Project Management<audience> · for AI and software startups</audience>",
+				"headline": "We manage software projects for AI and software startups, on budget and on time.",
+				"sub": `We get your idea or prototype to production, time- and cost-efficiently: we work out the requirements,
+					the architecture and the timeline, then manage execution and team decisions end to end. You get one weekly
+					decision and progress update, everything else is handled, so you can focus on the important parts.
+					Explained in plain text throughout.`,
+				"note": "Free and without obligation. You get a short assessment of your project.",
+			},
+			// The one conversion action on the page – the same words wherever it appears
+			"cta": {
+				"label": "Book a Free Strategy Call",
+			},
+			"proof": {
+				"label": "Recent work",
+				"items": {
+					"forecasting": {
+						"title": "Forecasting platform",
+						"text": "Bayesian regression with a Monte Carlo roll-up",
+					},
+					"marketData": {
+						"title": "AI news filtering",
+						"text": "Market news weighed and filtered by AI, live from the FastMarkets API",
+					},
+					"documents": {
+						"title": "AI document extraction",
+						"text": "Report data from PDF, Word, Excel and CSV",
+					},
+					"jobs": {
+						"title": "Job intake",
+						"text": "From email into Google Sheets and a custom job system",
+					},
+				},
+			},
+			"problem": {
+				"title": "A good idea isn't a project yet.",
+				"intro": `You have an idea, maybe a prototype an AI tool built for you. What is missing is everything
+					between that and a team that delivers: the tools, the structure, the order of work, and the people.`,
+				"items": {
+					"tools": {
+						"title": "Paying for the wrong tools",
+						"text": "Too many subscriptions, or the expensive ones, and tools that do not talk to each other.",
+					},
+					"outsourcing": {
+						"title": "Built the way that suits them",
+						"text": `An external team builds the way that is easiest for them. Without a plan of your own you
+							cannot tell whether that is best for you.`,
+					},
+					"plan": {
+						"title": "No plan to steer by",
+						"text": `Without milestones and work packages nobody can say whether the project is on track, until
+							it is over budget.`,
+					},
+				},
+			},
+			"outcomes": {
+				"title": "Lower costs, fewer worries, and your time back.",
+				"items": {
+					"tools": {
+						"title": "You only pay for tools you use",
+						"text": "The right tools, sized for your business. No stack of subscriptions nobody opens.",
+					},
+					"structure": {
+						"title": "Nothing gets built twice",
+						"text": "One architecture up front, so the parts fit together instead of being rebuilt later.",
+					},
+					"budget": {
+						"title": "No surprises in budget or timeline",
+						"text": `A timeline and a budget to steer by, issues handled as they come up, and tech and hiring
+							decisions explained before you commit money to them.`,
+					},
+					"meetings": {
+						"title": "Your week back",
+						"text": `We run the day-to-day. One weekly check-in and a status report, so your hours go into your
+							product and your customers.`,
+					},
+				},
+				"evidence": `This freed two of the clients below to take on more work: one runs parallel projects and has won
+					new clients, the other takes on more jobs with an error rate close to zero.`,
+			},
+			"solution": {
+				"title": "One person between your business and your tech.",
+				"intro": `<p>We manage your project from the initial idea to the finished product, including its structure,
+					tools, consulting, hiring support and day-to-day operations. And we translate between business and tech,
+					so a misunderstanding doesn't turn into weeks of rework.</p>
+					<p>Our expertise combines hands-on experience in software development with an academic education, so
+					our work rests on both practice and theory.</p>`,
+				"estimate": "We solve about 95% of the issues that come up without you having to do anything.",
+				"ctaLine": "Get on a call, get your assessment, and start cutting time and cost.",
+				"portraitAlt": "Felix, who runs Zentru Systems",
+				"stagesTitle": "How a project comes together",
+				"ongoing": "Ongoing",
+				"stages": {
+					"assess": {
+						"title": "Assess",
+						"text": "Where your idea or prototype stands, and what is missing.",
+					},
+					"architecture": {
+						"title": "Structure",
+						"text": "One system architecture, so every part fits together.",
+					},
+					"tools": {
+						"title": "Tools",
+						"text": "Select, set up and connect the tools the project needs.",
+					},
+					"onboarding": {
+						"title": "Onboarding",
+						"text": "You and your team learn every tool that is new to you.",
+					},
+					"manage": {
+						"title": "Manage",
+						"text": "Issues, tasks, requirements, hires and meetings, handled continuously.",
+					},
+				},
+			},
+			"cases": {
+				"title": "Results from real projects",
+				"intro": "Two we bootstrapped and managed, one we built.",
+				// On the one case that was built, not managed – so nobody reads the other two into it
+				"implementationTag": "Implementation",
+				"labels": {
+					"challenge": "The situation",
+					"work": "What we did",
+					"result": "The result",
+				},
+				"items": {
+					"forecasting": {
+						"title": "A finance forecasting system",
+						"challenge": `An AI prototype, a first pilot client and a development team already hired in
+							India – but no plan that turned the idea of an advanced forecasting system into a system they could build.`,
+						"work": `Set up the project management tools, planned the idea into a system, and created,
+							delegated and managed the work with the team. When the forecasting engine put the budget and the
+							timeline at risk, we stepped in and built it ourselves.`,
+						"result": "The client was freed up to run parallel projects and win new clients.",
+					},
+					"jobs": {
+						"title": "Job extraction from email",
+						"challenge": "Job orders arrived by email and were moved into the job system by hand: slow and error-prone.",
+						"work": "A system that extracts jobs from incoming email into Google Sheets and a custom job system.",
+						"result": `More jobs taken on, errors practically at zero, and time to handle special jobs
+							personally, which improved retention and satisfaction.`,
+					},
+					"crm": {
+						"title": "Integrations for a CRM platform",
+						"challenge": `A platform that takes customers from first contact to conversion and on down the
+							funnel needed Outreach and PersistIQ integrated, and the funnel made visible.`,
+						"work": "Built and tested the Outreach and PersistIQ integrations and the funnel visualization.",
+						"result": "The core visualization funnel is used and brings value to every of their customers, which increased customer retention.",
+					},
+				},
+			},
+			"process": {
+				"title": "How it works",
+				"steps": {
+					"call": {
+						"title": "Book a strategy call",
+						"text": "We talk about your project, what it should achieve and where it is stuck.",
+					},
+					"plan": {
+						"title": "Get an assessment and a plan",
+						"text": "We work out the current state and the solutions, then create the timeline and the architecture.",
+					},
+					"implement": {
+						"title": "Tools get implemented",
+						"text": "We set up and connect the agreed tools, onboard your team and create the tasks.",
+					},
+					"manage": {
+						"title": "The project gets managed",
+						"text": "We run the day-to-day – tasks, issues, hires and costs – with one weekly check-in and a status report.",
+					},
+				},
+			},
+			"packages": {
+				"title": "What's included",
+				"intro": `We manage your project, with one weekly check-in to keep you up to date – setting it
+					up and choosing the right tools are part of that.`,
+				"caption": "What the package includes",
+				"featureLabel": "Included",
+				"included": "Included",
+				"notIncluded": "Not included",
+				"priceLabel": "Pricing",
+				"management": {
+					"name": "Project Management",
+					"summary": "Your project, managed – set-up and tools included.",
+					"fit": "With one weekly check-in to keep you up to date.",
+					"price": "Setup at a fixed price, then monthly or hourly",
+				},
+				"rows": {
+					"assessment": "Project assessment report",
+					"architecture": "System architecture and work packages",
+					"timeline": "Timeline and budget to steer by",
+					"tools": "The right tools, set up and connected",
+					"onboarding": "Onboarding for you and your team",
+					"consulting": "Tech and hiring consulting",
+					"translation": "One contact who translates between tech and business",
+					"dayToDay": "Day-to-day project management",
+					"meetings": "One weekly check-in instead of many meetings",
+					"reports": "Status reports",
+					"issues": "Issue handling and cost control",
+				},
+			},
+			// Plain strings: they also go into the page's structured data
+			"faq": {
+				"title": "Questions",
+				"items": {
+					"software": {
+						"question": "Will this work with our existing software?",
+						"answer": "Yes. We start from the tools you already use and build around them.",
+					},
+					"knowledge": {
+						"question": "Do we need technical knowledge?",
+						"answer": "No. We explain everything in plain language. If you do have technical knowledge, all the better.",
+					},
+					"duration": {
+						"question": "How long does implementation take?",
+						"answer": `Management is ongoing. Setting the project up, as part of it, usually takes one to two weeks,
+							faster if we get the information we need when we need it. Shaping the idea together takes longer.`,
+					},
+					"consulting": {
+						"question": "Is the consulting included?",
+						"answer": "Yes. Tech and hiring consulting is part of the management.",
+					},
+					"handover": {
+						"question": "Can others work with the system?",
+						"answer": `Yes. We build the setup, and onboard your team on it, so that your managers can step in
+							and onboard new hires themselves.`,
+					},
+					"breaks": {
+						"question": "What happens if something stops working?",
+						"answer": `You can always reach out to us. With our standard setup we also let you know about problems
+							other clients run into, and help you apply the fix.`,
+					},
+					"smallBusiness": {
+						"question": "Is this suitable for an early-stage startup?",
+						"answer": `Yes, that is who it is for. A young startup without a large team of its own should still be
+							able to build world-class software.`,
+					},
+					"involvement": {
+						"question": "How much involvement is required from our team?",
+						"answer": "As much as you want. At the minimum you talk to us only once a week and we do the rest.",
+					},
+					"pricing": {
+						"question": "How is the service priced?",
+						"answer": `The setup, up to {weeks} weeks, is a fixed price. Management afterwards is billed monthly
+							or by the hour, whichever fits your project better.`,
+					},
+					"call": {
+						"question": "What happens during the call?",
+						"answer": `We learn about the project you have in mind, and whether and how we can help best. If we
+							work together, we start right away.`,
+					},
+				},
+			},
+			"finalCta": {
+				"title": "Find out how your project can finish strong.",
+				"intro": "In a free strategy call you get:",
+				"items": {
+					"assessment": "A brief assessment of where your project stands",
+					"recommendations": "Practical recommendations on technology and project structure",
+					"nextSteps": "Clear next steps, whether you work with us or not",
+				},
+				"note": "For AI and software startups with a project in mind. Free, no obligation.",
+			},
+			// The page the booking tool sends people back to
+			"booked": {
+				"title": "Your call is booked.",
+				"intro": "Thank you. The confirmation and the calendar invite are on their way to your inbox.",
+				"prepareTitle": "To get the most out of the call",
+				"prepare": `<ul>
+					<li>A few sentences about your idea, or a link to your prototype</li>
+					<li>What the project should achieve, and by when</li>
+					<li>The tools and people you already have</li>
+				</ul>`,
+				"change": "Need to move the call? Use the link in your confirmation email.",
+				"back": "Back to Project Management",
+			},
+		},
+		// /development-integrated-design – the same single job as /project-management: a booked strategy call.
+		// What both pages say word for word (the button, the case labels, the CRM case, the table labels, the
+		// service area) is read from projectBootstrap rather than repeated here.
+		"designAgencies": {
+			// The tile on /services
+			"name": "Development integrated Design",
+			"subline": "Development services for design agencies",
+			"meta": {
+				"title": "Development Services for Design Agencies | Zentru Systems",
+				// Search results cut this off at ~160 characters
+				"description": "We help design agencies set up and manage development services for more revenue, with a process that follows design and one weekly update.",
+			},
+			// Not shown on the page: llms.txt and the structured data
+			"seo": {
+				"summary": `We help design agencies set up and manage their development services for more revenue, using
+					design-friendly systems and tools – requiring only one weekly decision and progress update, with
+					everything else handled. So they can focus on designing.`,
+				"audience": "Design agencies",
+				// The link to this page's llms.txt, from the site's own
+				"llmsTxt": "This service as llms.txt",
+			},
+			"hero": {
+				// <audience> is left out on a phone, where the headline right below already says it
+				"eyebrow": "Development integrated Design<audience> · for design agencies</audience>",
+				"headline": "We help design agencies set up and manage their development services.",
+				"sub": `For more revenue, from the clients you already design for. Our systems and tools are design
+					friendly: the process follows your design process instead of working against it. You get one weekly
+					decision and progress update, everything else is handled, so you can focus on designing.`,
+				"note": "Free and without obligation. You get a short assessment of how development fits your agency.",
+			},
+			"proof": {
+				"label": "Recent work",
+				"items": {
+					"finance": {
+						"title": "Finance forecasting UI/UX",
+						"text": "Ideated, designed and implemented, with animations, colors and design cues",
+					},
+					"funnel": {
+						"title": "Funnel visualization",
+						"text": "The core of a CRM platform, of value to every one of its customers",
+					},
+				},
+			},
+			"problem": {
+				"title": "A design handed off is revenue handed off.",
+				"intro": `Your clients need their designs built. When development isn't part of your offer, that part of
+					the project goes elsewhere – and offering it yourself takes a process, tools and people that have to be
+					in place first.`,
+				"items": {
+					"handoff": {
+						"title": "Revenue that ends at the handoff",
+						"text": "The design is done, the build goes to someone else, and the revenue goes with it.",
+					},
+					"process": {
+						"title": "A process that works against design",
+						"text": "Development runs on its own terms and processes.",
+					},
+					"time": {
+						"title": "Design, don't code",
+						"text": "Coming up with great designs is hard enough, spreading yourself thin between code and design won't help.",
+					},
+				},
+			},
+			"outcomes": {
+				"title": "More revenue, a process that fits, and your time for design.",
+				// On the outcome only Management delivers
+				"managementTag": "With Management",
+				"items": {
+					"revenue": {
+						"title": "Development revenue from clients you already have",
+						"text": `Your clients' projects don't end at the design: you offer the build too, and the revenue stays
+							with you.`,
+					},
+					"process": {
+						"title": "A process that follows design",
+						"text": `Design has its own process. Ours follows it instead of working against it, so the translation
+							from design to outcome is much better.`,
+					},
+					"noTeam": {
+						"title": "Start without a development team",
+						"text": `If you want, we implement your smaller projects ourselves, so you can offer development
+							before you have developers.`,
+					},
+					"time": {
+						"title": "Your week back",
+						"text": `We run the development day-to-day. One weekly decision and progress update, everything else
+							handled, so your hours go into design.`,
+					},
+				},
+				"evidence": `One example from below: the funnel visualization we built for a CRM platform brings value to every
+					one of its customers, which increased the platform's customer retention.`,
+			},
+			"solution": {
+				"title": "One person between your design and its development.",
+				"intro": `<p>We set up your agency's development services – the structure, the process, the tools and the
+					consulting – around the way you design. If you want, we also manage the development for you, and implement
+					your smaller projects ourselves. And we translate between design and development, so a
+					misunderstanding doesn't turn into weeks of rework.</p>
+					<p>Our expertise combines hands-on experience in software development with an academic education, so
+					our work rests on both practice and theory.</p>`,
+				"ctaLine": "Get on a call, get your assessment, and start offering development.",
+				"stagesTitle": "How your development service comes together",
+				// Under the last stage, which is both
+				"ongoing": "Optional, ongoing",
+				"stages": {
+					"assess": {
+						"title": "Assess",
+						"text": "Where your agency stands, how you design, and what development needs to fit in.",
+					},
+					"architecture": {
+						"title": "Structure",
+						"text": "One structure for your development service, built around your design process.",
+					},
+					"tools": {
+						"title": "Tools",
+						"text": "Select, set up and connect design-friendly tools, starting from the ones you use.",
+					},
+					"onboarding": {
+						"title": "Onboarding",
+						"text": "You and your team learn every tool that is new to you.",
+					},
+					"manage": {
+						"title": "Manage",
+						"text": "If you want: development, issues, tasks and hires, handled continuously.",
+					},
+				},
+			},
+			"cases": {
+				"title": "Results from real projects",
+				// On the finance case – the CRM case keeps Project Management's "Implementation"
+				"designTag": "Design and implementation",
+				// The CRM case's image – the case's words are Project Management's, its picture is this page's
+				"crmMediaAlt": "The platform's funnel visualization, from 258 contacted prospects down to 2 opportunities",
+				// The carousel's buttons
+				"previous": "Previous",
+				"next": "Next",
+				"items": {
+					"finance": {
+						"title": "A next-generation interface for finance forecasting",
+						"challenge": `A finance forecasting platform needed an interface to match: a UI/UX not seen in finance
+							tools before.`,
+						"work": `Ideated, designed and implemented a next-generation experience for finance tools, with
+							thoughtful animations, colors and design cues.`,
+						"result": "Through this design and the bespoke process, the client could increase prices while raising satisfaction.",
+						// Describes every image and video in the case's carousel
+						"mediaAlt": "The finance forecasting interface",
+					},
+				},
+			},
+			"process": {
+				"title": "How it works",
+				"steps": {
+					"call": {
+						"title": "Book a strategy call",
+						"text": "We talk about your agency, your clients and how you design.",
+					},
+					"plan": {
+						"title": "Get an assessment and a plan",
+						"text": "We work out how and where development fits in with your design process.",
+					},
+					"setup": {
+						"title": "Your development service gets set up",
+						"text": "We set up and connect the tools, onboard your team and integrate the process in yours. At a fixed price, consulting included.",
+					},
+					"options": {
+						"title": "If you want: management and implementation",
+						"text": `We manage the development with one weekly decision and progress update, and implement your
+							smaller projects. Management can be added at any time.`,
+					},
+				},
+			},
+			"packages": {
+				"title": "What's included",
+				"intro": `The Setup is the offer: your development service, set up at a fixed price, with consulting included.
+					Management can be added at any time. Implementing your smaller projects is billed separately,
+					because it depends on your client's project.`,
+				"caption": "What each package includes",
+				// Over the rows only Management covers – they are about the development, not the setup
+				"developmentRows": "Managing the development itself",
+				"setup": {
+					"tag": "The default",
+					"name": "Setup",
+					"summary": "Your development service, set up around your design process.",
+					"fit": "For agencies that run development themselves, with the right structure and tools.",
+					"price": "Fixed price, consulting included",
+				},
+				"management": {
+					"tag": "Upgrade",
+					"name": "Setup + Management",
+					"summary": "Your development service, set up and managed.",
+					"fit": "With one weekly decision and progress update, everything else handled.",
+					"price": "Setup at a fixed price, then monthly or hourly",
+				},
+				"rows": {
+					"assessment": "Assessment report",
+					"architecture": "Structure for your development service",
+					"process": "A development process that follows your design process",
+					"tools": "Design-friendly tools, set up and connected",
+					"onboarding": "Onboarding for you and your team",
+					"consulting": "Tech and hiring consulting",
+					"translation": "One contact who translates between design and development",
+					"dayToDay": "Day-to-day development management",
+					"meetings": "One weekly decision and progress update",
+					"reports": "Status reports",
+					"issues": "Issue handling and cost control",
+				},
+			},
+			// Plain strings: they also go into the page's structured data
+			"faq": {
+				"title": "Questions",
+				"items": {
+					"designProcess": {
+						"question": "Will this change how we design?",
+						"answer": `No. Design has its own process, and our systems and tools follow it instead of working
+							against it. Development fits around the way you already work.`,
+					},
+					"implementation": {
+						"question": "Do you build the projects yourselves?",
+						"answer": `If you want, your smaller ones. Implementation is billed separately, because it
+							depends on your client's project.`,
+					},
+					"management": {
+						"question": "Do we have to hand over the management?",
+						"answer": `No. The Setup is the offer, and you can run development yourselves. If you want us to manage
+							it, you can add that at any time.`,
+					},
+					"developers": {
+						"question": "Do we need our own developers?",
+						"answer": "Not to start. We can implement your smaller projects while your development service grows.",
+					},
+					"revenue": {
+						"question": "How does this bring in more revenue?",
+						"answer": `Your clients' projects don't end at the design. With development in your offer, you build
+							what you design, for the clients you already have, instead of handing that part of the project to
+							someone else.`,
+					},
+					"software": {
+						"question": "Will this work with our existing tools?",
+						"answer": "Yes. We start from the tools you already use and build around them.",
+					},
+					"knowledge": {
+						"question": "Do we need technical knowledge?",
+						"answer": "No. We explain everything in plain language. If you do have technical knowledge, all the better.",
+					},
+					"involvement": {
+						"question": "How much of our time does it take?",
+						"answer": `As much as you want. With Management, you talk to us only once a week – one decision and
+							progress update – and we do the rest.`,
+					},
+					"pricing": {
+						"question": "How is the service priced?",
+						"answer": `The Setup is a fixed price, with no time limit and consulting included. Management, if you
+							add it, is billed monthly or by the hour, whichever fits better. Implementation is billed separately,
+							because it depends on your client's project.`,
+					},
+					"call": {
+						"question": "What happens during the call?",
+						"answer": `We learn about your agency, your clients and how you design, and whether and how we can help
+							best. If we work together, we start right away.`,
+					},
+				},
+			},
+			"finalCta": {
+				"title": "Find out how development fits into your agency.",
+				"intro": "In a free strategy call you get:",
+				"items": {
+					"assessment": "A brief assessment of where your agency stands",
+					"recommendations": "Practical recommendations on process, tools and structure",
+					"nextSteps": "Clear next steps, whether you work with us or not",
+				},
+				"note": "For design agencies that want to offer development. Free, no obligation.",
+			},
+			// The page the booking tool sends people back to. Its other lines are Project Management's.
+			"booked": {
+				"prepare": `<ul>
+					<li>A few sentences about your agency and how you design</li>
+					<li>The kind of projects your clients bring you</li>
+					<li>The tools and people you already have</li>
+				</ul>`,
+				"back": "Back to Development integrated Design",
+			},
 		},
 		"evar": {
 			"subline": "Games, space games",
 		},
-		"inTheFuture": "In the future you will see all my fields here.",
 	},
 	// always there, nav, footer general translations
 	"Always": {
 		// Nav
 		"products": "Products",
-		"fields": "Fields",
+		"services": "Services",
+		"aboutPage": "About",
 		// Footer
 		"letsMeetAt": "Let's meet at",
 		"weAre": "This is",
 		"imprint": "Imprint",
-		"about": "About me",
+		"about": "About",
 		"privacyPolicy": "Privacy Policy",
 		"email": "E-Mail",
 		"valid": "valid",
 		"invalid": "invalid",
+		// The consent banner, and the footer entry that reopens it
+		"cookies": {
+			"label": "Cookie consent",
+			"text": `This site uses Google Analytics to understand how visitors use it. It sets cookies and only runs if
+				you accept. Anonymous, cookie-free statistics from Vercel run either way.`,
+			"policy": "Privacy Policy",
+			"accept": "Accept",
+			"decline": "Decline",
+			"settings": "Cookie settings",
+		},
 	},
 	//
 	"Signup": {
 		"share": "Share what you found?",
-		"noticed": "You will hear back from me as soon as possible.",
-		"multipleNotice": "I won't send you two emails, but I registered your eagerness!",
+		"noticed": "You will hear back from us as soon as possible.",
+		"multipleNotice": "We won't send you two emails, but we registered your eagerness!",
 	},
 	//
 	"createdBy": "Designed and built by Zentru Systems 🫀 ❤️"
