@@ -9,7 +9,7 @@ export default {
 				Da – so schnell baust du dir einen Songstarter, jetzt die DAW öffnen, Spuren hineinziehen und du bist bereit loszulegen.`,
 			"headsection": {
 				"whatItIs": "Musik für dich.",
-				"reason": "Verliere keine Melodie mehr während du unterwegs bist oder einen Spaziergang im Park machst.",
+				"reason": "Verliere <accent>keine Melodie</accent> mehr während du unterwegs bist oder einen Spaziergang im Park machst.",
 			},
 			"earlyAccess": {
 				"getEarlyAccess": "Hol dir deinen Vorabzugang",
@@ -375,7 +375,7 @@ export default {
 			// TODO: Get the gaming aspect in there, "Windowswitching like gaming", "switch windows with like Tony Stark"
 			"headsection": {
 				"whatItIs": "Fenster wechseln, produktiv mit Emotionen",
-				"reason": "Keine leeren Fahrten mit deinem Cursor, das Menü ist immer dort, wo du bist.",
+				"reason": "Keine leeren Fahrten mit deinem Cursor, das Menü ist immer <accent>dort, wo du bist</accent>.",
 			},
 			"earlyAccess": {
 				"getEarlyAccess": "Hol dir deinen Vorabzugang",

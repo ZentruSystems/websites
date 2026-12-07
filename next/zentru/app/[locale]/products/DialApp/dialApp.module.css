@@ -1,119 +1,79 @@
-.headSection {
-	grid-template-areas:
-		". . ."
-		". title ."
-		".  btn ."
-		". . ."
-		". text ."
-	;
+/*
+ * Two statements, not the about page's three: next to the dial `vSpaceing` would push them to the
+ * top and bottom of the band, so they sit together and centred instead.
+ */
+.statements {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	gap: var(--paddingUnit);
+}
 
-	grid-template-columns: 1fr auto 1fr;
-	grid-template-rows: 200px auto auto 185px 1fr;
-
-	/* fills the whole view, respecting the navigationBar */
-	--fullViewHeight: calc(100vh - var(--nav-height));
-	/* How much the next section should be visible */
-	--viewOver: max(calc(20vh - 100px), 30px);
-	/* The next section should be visible a bit */
-	--adaptiveHeight: calc(var(--fullViewHeight) - var(--viewOver));
-	/* Slow growth from here */
-	--adaptiveMaxHeight: calc(500px + 20vh);
-	/* Grow to this height at max, no matter what */
-	--maxHeight: calc(600px + var(--normalPadding));
-	/* At least show all content */
-	--minHeight: 630px;
-
-	/* maxHeight limited adaptiveMaxHeight */
-	--limitedAdaptiveMaxHeight: min(var(--adaptiveMaxHeight), var(--maxHeight));
-	/* limitedAdaptive Height */
-	--limitedHeight: min(var(--adaptiveHeight), var(--limitedAdaptiveMaxHeight));
-
-
-	height: max(var(--limitedHeight), var(--minHeight));
-	/* height: max-content; */
-	overflow: clip;
-	width: 100%;
-
+/*
+ * The dial, its two states stacked. Both SVGs share one frame – the ring plus 44 of 940 units on
+ * every side – so the selected wedge can pop out without the dial moving. 440px keeps the ring at
+ * about the 400px it was drawn for.
+ *
+ * Sized from the viewport, not as a percentage: its column is an inline grid sized by its content,
+ * and a percentage of that resolves against itself (286px at 1440, 1px on a phone).
+ */
+.dial {
+	--dial: min(440px, 38vw);
 	position: relative;
-}
-.headSection img {
-	position: absolute;
-	height: 400px;
-	width: 400px;
-	aspect-ratio: 1;
-	left: -137px;
-	top: -165px;
-}
-
-.recImage {
-	grid-area: rec;
-	position: absolute;
-	/* top: 57%; */
-
-	--imageHeight: 600px;
-	--sectionHeight: calc(100vh - var(--nav-height) - (min(5vh, 30px)));
-
-	max-height: 600px;
-	max-width: 350px;
-
-	/* --intrusion: min(80px + 20%, 260px); */
-	/* clip-path: rect(0 100% calc(var(--intrusion) * 2) 0); */
-	/* mask-clip: clip-box; */
-	/* top: calc(var(--sectionHeight) - var(--intrusion)); */
-	/* top: 50px; */
-	/* bottom: max(calc(600px), -300px); */
-	left: calc(5vw - 20px);
-	/* margin-bottom: -50%; */
-	/* bottom: calc(100% - 680px); */
-	bottom: min(calc(80% - 550px), -280px);
-	z-index: -1;
-}
-
-.neutralImage {
-	z-index: -1;
+	width: var(--dial);
+	height: var(--dial);
 	justify-self: center;
-	max-height: 600px;
-	max-width: 350px;
 }
 
-/* .recHeadBackground {
-	display: grid;
-	grid-template-rows: minmax(70px, 3fr) 1fr minmax(10%, 0.3fr);
-	height: calc(100vh - var(--nav-height) - (min(5vh, 30px)));
-	position: absolute;
-	width: 100%;
-	z-index: -1;
+/*
+ * The centre is cut out down to just inside the ring: the dark SVG names the current window there,
+ * and the title and button take its place. 36% of the half-width stops short of the ring at ~39%.
+ */
+.dialState {
+	mask-image: radial-gradient(closest-side, transparent 36%, black 36.5%);
+	-webkit-mask-image: radial-gradient(closest-side, transparent 36%, black 36.5%);
+}
 
-	grid-template-areas:
-		"text  .   neut"
-		". title neut"
-		"rec   . neut";
-	grid-template-columns: 1fr 1fr 1fr;
-	grid-template-rows: 1fr 15vh 1fr;
-	overflow: clip;
-} */
+/* A cross-fade, not a layer on top: the popped wedge leaves a gap where the resting one would show through */
+.dialRest,
+.dialSelected {
+	transition: opacity 120ms ease-out;
+}
 
-@media screen and (max-width: 730px) {
-	.headSection img {
-		left: -145px;
-		top: -170px;
+.dialSelected,
+.dial:hover .dialRest {
+	opacity: 0;
+}
+
+.dial:hover .dialSelected {
+	opacity: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.dialRest,
+	.dialSelected {
+		transition: none;
 	}
 }
 
-@media screen and (min-width: 1000px) {
-	.headSection {
-		grid-template-areas:
-			". . . ."
-			"text . . ."
-			"text . title ."
-			"text . btn ."
-			"text . . ."
-			". . . ."
-		;
+.dialCenter {
+	position: absolute;
+	inset: 0;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+}
 
-		/* grid-template-columns: auto 170px 1fr 1fr; */
-		grid-template-rows: max(150px, 40%) 10px min-content auto auto max(170px, 40%);
-		--minHeight: 430px;
-		--maxHeight: 530px;
+/* Scales with the dial, so the name always fits inside the ring */
+.dialCenter h1 {
+	font-size: calc(var(--dial) * 0.1);
+	line-height: 1;
+}
+
+/* On a phone the column is the width minus the grid's padding column and gap on each side */
+@media screen and (max-width: 730px) {
+	.dial {
+		--dial: min(340px, calc(100vw - 2 * (var(--site-padding) + var(--grid-gap))));
 	}
 }

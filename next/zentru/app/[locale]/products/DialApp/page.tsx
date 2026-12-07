@@ -9,88 +9,59 @@ import DialAppRadialMenuDark from "@/public/img/DialApp/Dial-Dark-currentWindow.
 import DialAppRadialMenuDarkSelected from "@/public/img/DialApp/Dial-Dark-selected.not.svg";
 import DialAppRadialMenuLight from "@/public/img/DialApp/Dial-Light-currentWindow.not.svg";
 import DialAppRadialMenuLightSelected from "@/public/img/DialApp/Dial-Light-selected.not.svg";
-import DarkProjectViewImageNeutral from "@/public/img/rec/ProjectView - neutral - iPhone - dark.svg";
-import ProjectViewImageNeutral from "@/public/img/rec/ProjectView - neutral - iPhone.svg";
-import DarkProjectViewImageRecordingAudio from "@/public/img/rec/ProjectView - recording audio - iPhone - dark.svg";
-import ProjectViewImageRecordingAudio from "@/public/img/rec/ProjectView - recording audio - iPhone.svg";
+import VerticalDivider from "common/components/verticalDivider/VerticalDivider";
 import { useTranslations } from "next-intl";
 import Link from "next/link";
-import { useState } from "react";
+import { ReactNode } from "react";
 
-const DarkProjectViewImageNeutralPath = "/img/rec/ProjectView - neutral - iPhone - dark.svg";
-const ProjectViewImageNeutralPath = "/img/rec/ProjectView - neutral - iPhone.svg";
+/** The one accented phrase in the head, set as the about page sets its "love" */
+const accent = {
+	accent: (chunks: ReactNode) => <span className="bold mutedPrimaryAccent" style={{ letterSpacing: "0%" }}>{chunks}</span>,
+};
 
 export default function DialAppPage() {
 	const tDialApp = useTranslations("Products.DialApp");
 
-	const [isDialHovered, setIsDialHovered] = useState<Boolean>(false);
-
-	const dialAppTitle = <div className="vCenter hCenter" style={{ gridArea: "title", position: "relative" }}>
-		<h1 className="light" style={{ lineHeight: 1 }}>
-			DialApp
-		</h1>
-		<ThemedImage
-			style={{
-				maskImage: "radial-gradient(circle 50px at center, transparent 100%, black 100%)",
-				maskRepeat: "no-repeat"
-			}}
-			loading="eager"
-			lightSrc={isDialHovered ? DialAppRadialMenuLightSelected : DialAppRadialMenuLight}
-			darkSrc={isDialHovered ? DialAppRadialMenuDarkSelected : DialAppRadialMenuDark}
-			alt="no friction window switching on macOS"
-			onMouseEnter={e => setIsDialHovered(true)} onMouseLeave={e => setIsDialHovered(false)}
-		/>
-	</div>;
-
-	const text = <div className={style.text} style={{ gridArea: "text", maxWidth: "400px" }}>
-		<p>
-			{tDialApp("headsection.whatItIs")}
-		</p>
-		<p className="tPad bUnitPad" style={{}}>
-			{tDialApp("headsection.reason")}
-		</p>
-	</div>;
-
-	const signupButton = <Link
-		className="vCenter hCenter buttonSecondary hover"
-		href={"./DialApp/early-access"}
-		style={{ gridArea: "btn" }}
-	>
-		Early Access
-	</Link>
-
-	const recordingImage = <ThemedImage
-		loading="eager"
-		lightSrc={ProjectViewImageRecordingAudio}
-		darkSrc={DarkProjectViewImageRecordingAudio}
-		width="750" height="1000"
-		alt="project view of rec while an audio track is recording"
-		className={style.recImage}
-		style={{ gridArea: "rec" }}
-	/>;
-	const neutralImage = <ThemedImage
-		loading="eager"
-		lightSrc={ProjectViewImageNeutral}
-		darkSrc={DarkProjectViewImageNeutral}
-		width="750" height="1000"
-		alt="project view of rec"
-		className={style.neutralImage}
-		style={{
-			gridArea: "neut",
-			zIndex: -1,
-			// right: "7vw",
-			// position: "relative",
-		}}
-	/>;
-
-
 	return <>
-		<section className={style.headSection} style={{ maxWidth: "min(calc(500px + 40vw), 100vw)", width: "100%", alignSelf: "center" }}>
-			{dialAppTitle}
-			{signupButton}
-			{/* {recordingImage}
-			{neutralImage} */}
-			{text}
+		{/* The about page's head: statements on the left, the product on the right of the divider */}
+		<section className="Head bg-l5 hGrid">
+			<div className={`vCenter vBigPad ph-vPad s1 e7 ph-e5 vFill ${style.statements}`}>
+				<h2 className="light noMargin" style={{ letterSpacing: "-2.5%" }}>{tDialApp("headsection.whatItIs")}</h2>
+				<h2 className="light noMargin" style={{ letterSpacing: "-2.5%" }}>{tDialApp.rich("headsection.reason", accent)}</h2>
+			</div>
+			<div className="s8 e13 flex ph-s1 ph-e5 ph-flex-vert">
+				<VerticalDivider className="vAltPad rGap lGap" />
+				<div className="vCenter vPad ph-tUnitPad vFill hFill il-grid layoutHCenter">
+					{/* Both states stacked: the pointer brings up the selected one, as the menu itself would */}
+					<div className={style.dial}>
+						<ThemedImage
+							className={`${style.dialState} ${style.dialRest}`}
+							fill
+							sizes="440px"
+							loading="eager"
+							lightSrc={DialAppRadialMenuLight}
+							darkSrc={DialAppRadialMenuDark}
+							alt="no friction window switching on macOS"
+						/>
+						<ThemedImage
+							className={`${style.dialState} ${style.dialSelected}`}
+							fill
+							sizes="440px"
+							loading="eager"
+							lightSrc={DialAppRadialMenuLightSelected}
+							darkSrc={DialAppRadialMenuDarkSelected}
+							alt=""
+							aria-hidden
+						/>
+						<div className={style.dialCenter}>
+							<h1 className="light noMargin">DialApp</h1>
+						</div>
+					</div>
+					<Link className="vCenter hCenter buttonSecondary hover tMarg" href={"./DialApp/early-access"}>
+						Early Access
+					</Link>
+				</div>
+			</div>
 		</section>
 		<Section title={tDialApp("section2.title")}
 			className="bg-l5 paragraphSpaceLarger"
