@@ -1,7 +1,6 @@
 "use client";
 
-import useTheme from "common/theming/useTheme";
-import Image, { ImageProps } from "next/image";
+import { getImageProps, ImageProps } from "next/image";
 import { MouseEventHandler } from "react";
 
 type AdditionalProps = {
@@ -14,22 +13,23 @@ type AdditionalProps = {
 }
 type ThemedImagePropsType = AdditionalProps & Omit<ImageProps, "src">;
 
-export default function ThemedImage(props: ThemedImagePropsType) {
-	const { prefersLight } = useTheme();
+/** A path as one `srcset` candidate: unencoded, a space would end the URL and a comma the candidate */
+const asCandidate = (url: string) => url.replace(/ /g, "%20").replace(/,/g, "%2C");
 
-	const { lightSrc, darkSrc } = props;
+/**
+ * The browser picks the version, by the same `prefers-color-scheme` the theme's tokens follow.
+ *
+ * Not chosen in script: the server can't know the scheme, so a choice made on the client differs
+ * from the server's HTML, and React keeps the server's attributes – which left the light image in
+ * dark mode on every page after the first. `display: contents` keeps the wrapper out of the layout.
+ */
+export default function ThemedImage({ lightSrc, darkSrc, ...rest }: ThemedImagePropsType) {
+	const { props: light } = getImageProps({ ...rest, src: lightSrc });
+	const { props: dark } = getImageProps({ ...rest, src: darkSrc });
 
-	// trust me bro
-	const imgProps: any = { ...props, lightSrc: undefined, darkSrc: undefined, src: undefined } as any;
-	delete imgProps.lightSrc;
-	delete imgProps.darkSrc;
-	delete imgProps.src;
-
-	if (prefersLight == undefined) {
-		return <Image src={lightSrc} {...imgProps} />
-	}
-
-	// for better performance:
-	// https://stackoverflow.com/questions/71313889/how-can-i-present-a-different-next-image-based-on-the-users-preferred-color-sch
-	return <Image src={prefersLight ? lightSrc : darkSrc} {...imgProps} />
+	return <picture style={{ display: "contents" }}>
+		<source media="(prefers-color-scheme: dark)" srcSet={dark.srcSet ?? asCandidate(dark.src)} sizes={dark.sizes} />
+		{/* eslint-disable-next-line jsx-a11y/alt-text -- `alt` is in the props from getImageProps */}
+		<img {...light} />
+	</picture>;
 }

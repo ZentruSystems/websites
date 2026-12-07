@@ -9,7 +9,7 @@ export default {
 			There – you got yourself a songstarter, now jump into the DAW, drag over the stems and you are ready to start the song.`,
 			"headsection": {
 				"whatItIs": "Music creation for you.",
-				"reason": "Never miss a line in your head, while driving on the road or taking a walk in the park.",
+				"reason": "Never miss <accent>a line in your head</accent>, while driving on the road or taking a walk in the park.",
 			},
 			"earlyAccess": {
 				"getEarlyAccess": "Get early access to .rec",
@@ -364,7 +364,7 @@ export default {
 			// TODO: Get the gaming aspect in there, "Windowswitching like gaming", "switch windows with like Tony Stark"
 			"headsection": {
 				"whatItIs": "Window switching, productive with emotions",
-				"reason": "No empty travels with your cursor, the menu is always where you are.",
+				"reason": "No empty travels with your cursor, the menu is always <accent>where you are</accent>.",
 			},
 			"earlyAccess": {
 				"getEarlyAccess": "Get early access to DialApp",

@@ -7,70 +7,56 @@ import DarkProjectViewImageNeutral from "@/public/img/rec/ProjectView - neutral 
 import ProjectViewImageNeutral from "@/public/img/rec/ProjectView - neutral - iPhone.svg";
 import DarkProjectViewImageRecordingAudio from "@/public/img/rec/ProjectView - recording audio - iPhone - dark.svg";
 import ProjectViewImageRecordingAudio from "@/public/img/rec/ProjectView - recording audio - iPhone.svg";
+import VerticalDivider from "common/components/verticalDivider/VerticalDivider";
 import { getTranslations } from "next-intl/server";
 import Link from "next/link";
+import { ReactNode } from "react";
 
-const DarkProjectViewImageNeutralPath = "/img/rec/ProjectView - neutral - iPhone - dark.svg";
-const ProjectViewImageNeutralPath = "/img/rec/ProjectView - neutral - iPhone.svg";
+/** The one accented phrase in the head, set as the about page sets its "love" */
+const accent = {
+	accent: (chunks: ReactNode) => <span className="bold mutedPrimaryAccent" style={{ letterSpacing: "0%" }}>{chunks}</span>,
+};
 
 export default async function RecPage() {
 	const tRec = await getTranslations("Products.rec");
 
-	const recTitle = <h1 className="light vCenter hCenter" style={{
-		gridArea: "title",
-		// width: "100%",
-		// textAlign: "center"
-	}}>.rec</h1>;
-
-	const text = <div className={style.text} style={{ gridArea: "text", maxWidth: "400px" }}>
-		<p className="tBigPad lUnitPad" style={{}}>
-			{tRec("headsection.whatItIs")}
-		</p>
-		<p className="tPad lUnitPad" style={{}}>
-			{tRec("headsection.reason")}
-		</p>
-	</div>;
-
-	const signupButton = <Link
-		className="vCenter hCenter buttonSecondary hover"
-		href={"./.rec/early-access"}
-		style={{ gridArea: "btn" }}
-	>
-		Early Access
-	</Link>
-
-	const recordingImage = <ThemedImage
-		loading="eager"
-		lightSrc={ProjectViewImageRecordingAudio}
-		darkSrc={DarkProjectViewImageRecordingAudio}
-		width="750" height="1000"
-		alt="project view of rec while an audio track is recording"
-		className={style.recImage}
-		style={{ gridArea: "rec" }}
-	/>;
-	const neutralImage = <ThemedImage
-		loading="eager"
-		lightSrc={ProjectViewImageNeutral}
-		darkSrc={DarkProjectViewImageNeutral}
-		width="750" height="1000"
-		alt="project view of rec"
-		className={style.neutralImage}
-		style={{
-			gridArea: "neut",
-			zIndex: -1,
-			// right: "7vw",
-			// position: "relative",
-		}}
-	/>;
-
-
 	return <>
-		<section className={style.recHeadSection} style={{maxWidth: "min(calc(500px + 40vw), 100vw)", width: "100%", alignSelf: "center"}}>
-			{text}
-			{recTitle}
-			{signupButton}
-			{recordingImage}
-			{neutralImage}
+		{/* The about page's head: statements on the left, the product on the right of the divider */}
+		<section className="Head bg-l5 hGrid">
+			<div className={`vCenter vBigPad ph-vPad s1 e7 ph-e5 vFill ${style.statements}`}>
+				<h2 className="light noMargin" style={{ letterSpacing: "-2.5%" }}>{tRec("headsection.whatItIs")}</h2>
+				<h2 className="light noMargin" style={{ letterSpacing: "-2.5%" }}>{tRec.rich("headsection.reason", accent)}</h2>
+			</div>
+			<div className="s8 e13 flex ph-s1 ph-e5 ph-flex-vert">
+				<VerticalDivider className="vAltPad rGap lGap" />
+				<div className="vCenter vPad ph-tUnitPad vFill hFill il-grid layoutHCenter">
+					{/* Both states stacked: the pointer starts the recording, as a tap on record would */}
+					<div className={style.phone}>
+						<ThemedImage
+							fill
+							sizes="220px"
+							loading="eager"
+							lightSrc={ProjectViewImageNeutral}
+							darkSrc={DarkProjectViewImageNeutral}
+							alt="project view of rec"
+						/>
+						<ThemedImage
+							className={style.recording}
+							fill
+							sizes="220px"
+							loading="eager"
+							lightSrc={ProjectViewImageRecordingAudio}
+							darkSrc={DarkProjectViewImageRecordingAudio}
+							alt=""
+							aria-hidden
+						/>
+					</div>
+					<h1 className="light noMargin tUnitPad hCenter">.rec</h1>
+					<Link className="vCenter hCenter buttonSecondary hover tMarg" href={"./.rec/early-access"}>
+						Early Access
+					</Link>
+				</div>
+			</div>
 		</section>
 		<Section title={tRec("section2.title")}
 			className="bg-l5 paragraphSpaceLarger"
