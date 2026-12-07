@@ -12,22 +12,22 @@ import DialAppRadialMenuLightSelected from "@/public/img/DialApp/Dial-Light-sele
 import VerticalDivider from "common/components/verticalDivider/VerticalDivider";
 import { useTranslations } from "next-intl";
 import Link from "next/link";
-import { ReactNode } from "react";
-
-/** The one accented phrase in the head, set as the about page sets its "love" */
-const accent = {
-	accent: (chunks: ReactNode) => <span className="bold mutedPrimaryAccent" style={{ letterSpacing: "0%" }}>{chunks}</span>,
-};
 
 export default function DialAppPage() {
 	const tDialApp = useTranslations("Products.DialApp");
 
 	return <>
-		{/* The about page's head: statements on the left, the product on the right of the divider */}
-		<section className="Head bg-l5 hGrid">
-			<div className={`vCenter vBigPad ph-vPad s1 e7 ph-e5 vFill ${style.statements}`}>
-				<h2 className="light noMargin" style={{ letterSpacing: "-2.5%" }}>{tDialApp("headsection.whatItIs")}</h2>
-				<h2 className="light noMargin" style={{ letterSpacing: "-2.5%" }}>{tDialApp.rich("headsection.reason", accent)}</h2>
+		{/* The about page's head: text on the left, the product on the right of the divider. On the page's own background, as before */}
+		<section className="Head hGrid">
+			<div className="vCenter vBigPad ph-vPad s1 e7 ph-e5 vFill">
+				<div style={{ maxWidth: "400px" }}>
+					<p>
+						{tDialApp("headsection.whatItIs")}
+					</p>
+					<p className="tPad bUnitPad">
+						{tDialApp("headsection.reason")}
+					</p>
+				</div>
 			</div>
 			<div className="s8 e13 flex ph-s1 ph-e5 ph-flex-vert">
 				<VerticalDivider className="vAltPad rGap lGap" />

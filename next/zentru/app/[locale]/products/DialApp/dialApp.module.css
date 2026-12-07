@@ -1,15 +1,4 @@
 /*
- * Two statements, not the about page's three: next to the dial `vSpaceing` would push them to the
- * top and bottom of the band, so they sit together and centred instead.
- */
-.statements {
-	display: flex;
-	flex-direction: column;
-	justify-content: center;
-	gap: var(--paddingUnit);
-}
-
-/*
  * The dial, its two states stacked. Both SVGs share one frame – the ring plus 44 of 940 units on
  * every side – so the selected wedge can pop out without the dial moving. 440px keeps the ring at
  * about the 400px it was drawn for.
