@@ -9,16 +9,16 @@ Route: `/products/speedswitch`. The onboarding page the app opens on first launc
 |---|---|
 | `page.tsx` | The page. One section per function, top to bottom in the order they render. |
 | `content.ts` | Which items exist and in which order — the message keys, not the text. |
-| `config.ts` | Prices, platforms, URLs — everything that is a decision rather than a fact. **Contains the open TODOs.** |
+| `config.ts` | Platforms, URLs — everything that is a decision rather than a fact. **Contains the open TODOs.** |
 | `media.ts` | Where the clips and stills go. The only file to touch when footage lands. |
 | `MediaSection.tsx` | Section with text on one side, media on the other. |
 | `DemoMedia.tsx` | A clip, a still, or a placeholder for one that doesn't exist yet. |
-| `DownloadCta.tsx` | Download / buy buttons, platform detection, analytics events. |
+| `DownloadCta.tsx` | The download button, platform detection, analytics events. |
 | `StickyCta.tsx` | Download bar that appears once the hero is off screen. |
 | `UseCaseTabs.tsx` | The use case selector. |
 | `SourceCapture.tsx` | Persists `?src=` on arrival. Renders nothing. |
 | `acquisitionSource.ts` | Sanitise / store / read / forward the `src` token. |
-| `analytics.ts` | The three events, sent through the site's existing Google Analytics tag. |
+| `analytics.ts` | The two events, sent through the site's existing Google Analytics tag. |
 
 ## Copy
 
@@ -30,8 +30,6 @@ the rest of the site. English and German are both complete.
 - Lists that render as cards or tabs are keyed objects, not arrays. `content.ts` holds the
   key order, so adding a feature, mode, FAQ entry or use case means adding it to both message
   files and listing its key there.
-- The price is a number in `config.ts`, formatted per locale by the messages that use it:
-  `€9.99` in English, `9,99 €` in German.
 - German mode names stay English — `Hold`, `Toggle`, `Inverted` — because that is what the
   app's own settings call them.
 
@@ -57,14 +55,13 @@ analytics tool was added.
 | Event | Props | Fired |
 |---|---|---|
 | `download_click` | `platform`, `src`, `source` | Any download link. `source` is the CTA's position on the page. |
-| `buy_click` | `src`, `source` | The buy button. |
 | `install_confirmed` | `src`, `platform`, `app_version` | `/welcome`, on first app launch. |
 
 ## The `src` round trip
 
 `?src=reddit-davinci` → sanitised to lowercase `[a-z0-9_-]`, max 64 chars → `localStorage`
 (not `sessionStorage`: the install often happens after the tab is closed) → appended to the
-download and checkout URLs → read back on `/welcome`, which fires `install_confirmed` and
+download URLs → read back on `/welcome`, which fires `install_confirmed` and
 redirects to `speedswitch://claim?src=<token>&v=1`.
 
 `direct` means no token was ever stored. The app uses `unknown` for "no claim arrived" —
@@ -74,8 +71,7 @@ agree or attribution silently returns nothing.
 
 ## Still open
 
-- **`config.ts` TODOs** — download URLs, checkout provider, domain, OG image, and the
-  trial / machine count / refund / minimum OS placeholders.
+- **`config.ts` TODOs** — download URLs, domain, OG image and the minimum OS placeholders.
 - **The clips and stills.** Every slot in `media.ts` is still a placeholder.
 - **The app side of the rename.** The product was called Transmission, then ShiftDown, before
   it became SpeedSwitch, and three of the names above are contracts the app has to match —

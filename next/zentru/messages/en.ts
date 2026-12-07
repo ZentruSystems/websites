@@ -52,13 +52,12 @@ export default {
 				"sub": `Hold a key and your pointer switches to a lower gear: the same hand movement now covers a quarter of the
 					distance. Place the exact node, the exact handle, the exact keyframe without leaving the zoom level you
 					are working at — and without reaching for a mouse you didn't bring.`,
-				"micro": "{days} usage days, full version. No account, no card.",
+				"micro": "No account needed.",
 				"demo": "Left: zoom in, nudge, zoom back out, check. Right: hold the key, nudge, done.",
 			},
 			"cta": {
-				"download": "Download free trial",
-				"downloadFor": "Download free trial — for {platform}",
-				"buy": "Buy — {price, number, ::currency/EUR}, one-time",
+				"download": "Download",
+				"downloadFor": "Download for {platform}",
 				"alsoFor": "Also for {platform}",
 			},
 			// Placeholder labels, kept for slots that have no footage yet
@@ -242,19 +241,6 @@ export default {
 				"controlLinkLabel": "privacy policy",
 				"controlAfterLink": ".",
 			},
-			"pricing": {
-				"title": "{price, number, ::currency/EUR}. Once.",
-				"items": {
-					"trial": "{days} usage days — only the days you use it count, full version, no card, no account",
-					"platforms": "{macOs}+ and {windows}+ in a single licence",
-					"machines": "Up to {machines} machines",
-					"updates": "Free updates",
-					"refund": "{days}-day refund, just email",
-				},
-				"anchor": "Introductory price. The regular price is {regular, number, ::currency/EUR precision-integer}.",
-				"note": `If you need this for a tremor or motor-control reason and {price, number, ::currency/EUR} is a barrier, email us and we'll send
-					you a licence.`,
-			},
 			"faq": {
 				"title": "Questions",
 				"items": {
@@ -283,12 +269,6 @@ export default {
 						"question": "Does it work with a drawing tablet?",
 						"answer": "Yes. A pen is direct but not precise — SpeedSwitch is the missing half.",
 					},
-					"usageDays": {
-						"question": "How does the trial count down?",
-						"answer": `In usage days, not calendar days. A day only counts once you actually use it — leave it
-							untouched for a week and the trial doesn't move. What you get is days of real work, not a countdown
-							that runs out while you're busy with something else.`,
-					},
 					"apps": {
 						"question": "Which apps does it work in?",
 						"answer": `All of them. It operates below the application layer, so it doesn't need to know anything
@@ -297,7 +277,7 @@ export default {
 					"appStore": {
 						"question": "Is it on the Mac App Store?",
 						"answer": `No. The Accessibility permission SpeedSwitch needs isn't available to sandboxed App Store
-							apps, so it's sold directly.`,
+							apps, so you download it directly from this page.`,
 					},
 					"linux": {
 						"question": "Linux?",
@@ -308,7 +288,7 @@ export default {
 			},
 			// Signing up for a Linux version, inside the FAQ answer that says there isn't one
 			"linuxInterest": {
-				"pitch": "I'd be interested in a Linux version for {price, number, ::currency/EUR}",
+				"pitch": "I'd be interested in a Linux version",
 				"action": "Put me down",
 				"success": "Noted. We'll email you if a Linux version happens.",
 				"alreadySignedUp": "You were already on the list — noted again anyway.",
@@ -316,7 +296,7 @@ export default {
 			},
 			"finalCta": {
 				"title": "Keep your zoom level. Hit the target anyway.",
-				"micro": "{days} usage days, full version. {macOs}+ and {windows}+.",
+				"micro": "{macOs}+ and {windows}+.",
 			},
 			// Opened by the app on first launch, before macOS shows the permission prompt
 			"welcome": {
@@ -352,7 +332,6 @@ export default {
 				},
 				"reassurance": `SpeedSwitch does not read what you type, does not record your screen, and does not send your
 					input anywhere.`,
-				"trialNote": "Your trial is running — {days} usage days, full version, no account, no card.",
 				"manualClaim": "Didn't the app come back to the front? Open SpeedSwitch",
 			},
 		},

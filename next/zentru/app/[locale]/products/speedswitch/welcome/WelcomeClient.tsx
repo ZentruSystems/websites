@@ -67,7 +67,6 @@ export default function WelcomeClient({ platform, appVersion }: {
 
 				{/* On macOS the permission section below says this at length, so it would only repeat */}
 				{isWindows && <p className={`${style.note} tMarg`}>{t("reassurance")}</p>}
-				<p className={`${style.note} tMarg`}>{t("trialNote", { days: `${speedSwitch.trialDays}` })}</p>
 
 				{claimHref && <p className={`${style.note} tMarg`}>
 					<a

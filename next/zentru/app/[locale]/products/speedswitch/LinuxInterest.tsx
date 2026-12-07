@@ -4,7 +4,6 @@ import Spinner from "common/components/spinner/Spinner";
 import { useTranslations } from "next-intl";
 import { useSignup } from "../baseSignup";
 import { readSource } from "./acquisitionSource";
-import { speedSwitch } from "./config";
 import style from "./speedswitch.module.css";
 
 /**
@@ -31,7 +30,7 @@ export default function LinuxInterest() {
 	}
 
 	return <div className={style.interest}>
-		<p>{t("pitch", { price: speedSwitch.price })}</p>
+		<p>{t("pitch")}</p>
 		<form
 			className={style.interestForm}
 			onSubmit={event => {

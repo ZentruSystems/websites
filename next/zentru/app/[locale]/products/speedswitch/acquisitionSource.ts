@@ -51,7 +51,7 @@ export function readSource(): string {
 	}
 }
 
-/** Appends the token to a download or checkout URL, leaving everything else untouched. */
+/** Appends the token to a download URL, leaving everything else untouched. */
 export function withSource(url: string, source: string): string {
 	try {
 		const resolved = new URL(url, window.location.origin);

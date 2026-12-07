@@ -53,13 +53,12 @@ export default {
 					ein Viertel der Strecke zurück. Triff genau den Punkt, genau den Griff,
 					genau das Keyframe – ohne die Zoomstufe zu verlassen, in der du gerade arbeitest, und ohne nach einer
 					Maus zu greifen, die du gar nicht dabeihast.`,
-				"micro": "{days} Nutzungstage, volle Version. Kein Konto, keine Karte.",
+				"micro": "Kein Konto nötig.",
 				"demo": "Links: reinzoomen, schieben, rauszoomen, prüfen. Rechts: Taste halten, schieben, fertig.",
 			},
 			"cta": {
-				"download": "Testversion herunterladen",
-				"downloadFor": "Testversion herunterladen – für {platform}",
-				"buy": "Kaufen – {price, number, ::currency/EUR}, einmalig",
+				"download": "Herunterladen",
+				"downloadFor": "Für {platform} herunterladen",
 				"alsoFor": "Auch für {platform}",
 			},
 			// Platzhalter-Beschriftungen für Slots, die noch kein Material haben
@@ -252,19 +251,6 @@ export default {
 				"controlLinkLabel": "Datenschutzerklärung",
 				"controlAfterLink": ".",
 			},
-			"pricing": {
-				"title": "{price, number, ::currency/EUR}. Einmal.",
-				"items": {
-					"trial": "{days} Nutzungstage – es zählen nur die Tage, an denen du es benutzt, volle Version, keine Karte, kein Konto",
-					"platforms": "{macOs}+ und {windows}+ in einer Lizenz",
-					"machines": "Bis zu {machines} Geräte",
-					"updates": "Kostenlose Updates",
-					"refund": "{days} Tage Rückgabe, eine E-Mail genügt",
-				},
-				"anchor": "Einführungspreis. Regulär kostet es {regular, number, ::currency/EUR precision-integer}.",
-				"note": `Wenn du das wegen eines Tremors oder aus motorischen Gründen brauchst und {price, number, ::currency/EUR} eine Hürde sind,
-					schreib uns – wir schicken dir eine Lizenz.`,
-			},
 			"faq": {
 				"title": "Fragen",
 				"items": {
@@ -294,12 +280,6 @@ export default {
 						"question": "Funktioniert es mit einem Grafiktablett?",
 						"answer": "Ja. Ein Stift ist direkt, aber nicht präzise – SpeedSwitch ist die fehlende Hälfte.",
 					},
-					"usageDays": {
-						"question": "Wie läuft der Testzeitraum ab?",
-						"answer": `In Nutzungstagen, nicht in Kalendertagen. Ein Tag zählt erst, wenn du es tatsächlich benutzt –
-							lass es eine Woche liegen und der Test bewegt sich nicht. Du bekommst Tage echter Arbeit, keinen
-							Countdown, der abläuft, während du mit etwas anderem beschäftigt bist.`,
-					},
 					"apps": {
 						"question": "In welchen Apps funktioniert es?",
 						"answer": `In allen. Es arbeitet unterhalb der Anwendungsebene und muss deshalb nichts über die Software
@@ -308,7 +288,7 @@ export default {
 					"appStore": {
 						"question": "Gibt es das im Mac App Store?",
 						"answer": `Nein. Die Bedienungshilfen-Berechtigung, die SpeedSwitch braucht, steht Apps aus dem App
-							Store nicht zur Verfügung. Deshalb verkaufen wir direkt.`,
+							Store nicht zur Verfügung. Deshalb lädst du es direkt hier herunter.`,
 					},
 					"linux": {
 						"question": "Linux?",
@@ -319,7 +299,7 @@ export default {
 			},
 			// Anmeldung für eine Linux-Version, in der FAQ-Antwort, die sagt, dass es keine gibt
 			"linuxInterest": {
-				"pitch": "Ich hätte Interesse an einer Linux-Version für {price, number, ::currency/EUR}",
+				"pitch": "Ich hätte Interesse an einer Linux-Version",
 				"action": "Trag mich ein",
 				"success": "Notiert. Wir melden uns, falls es eine Linux-Version gibt.",
 				"alreadySignedUp": "Du warst schon auf der Liste – trotzdem nochmal notiert.",
@@ -327,7 +307,7 @@ export default {
 			},
 			"finalCta": {
 				"title": "Behalte deine Zoomstufe. Triff trotzdem.",
-				"micro": "{days} Nutzungstage, volle Version. {macOs}+ und {windows}+.",
+				"micro": "{macOs}+ und {windows}+.",
 			},
 			// Wird von der App beim ersten Start geöffnet, bevor macOS nach der Berechtigung fragt
 			"welcome": {
@@ -363,7 +343,6 @@ export default {
 				},
 				"reassurance": `SpeedSwitch liest nicht mit, was du tippst, nimmt deinen Bildschirm nicht auf und sendet deine
 					Eingaben nirgendwohin.`,
-				"trialNote": "Dein Test läuft – {days} Nutzungstage, volle Version, kein Konto, keine Karte.",
 				"manualClaim": "Die App ist nicht in den Vordergrund gekommen? SpeedSwitch öffnen",
 			},
 		},
