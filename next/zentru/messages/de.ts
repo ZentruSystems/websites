@@ -367,6 +367,86 @@ export default {
 				"manualClaim": "Die App ist nicht in den Vordergrund gekommen? SpeedSwitch öffnen",
 			},
 		},
+		// Nicht gelistet: /products/tape-player, nur über den Link erreichbar
+		"tapePlayer": {
+			"meta": {
+				"title": "Tape Player – ein 80er-Kassettendeck für deinen Mac",
+				"description": `Was auf deinem Mac läuft, als Kassettendeck: drehende Spulen, VU-Meter, die das echte Audio messen,
+					und auf Wunsch Bandemulation. Mit Tape Player FX für die Musikproduktion.`,
+			},
+			"hero": {
+				"headline": "Ein 80er-Kassettendeck für deinen Mac-Schreibtisch.",
+				"sub": `Es liest, was gerade läuft – Apple Music, Spotify, ein Browser-Tab, alles, was sich bei macOS meldet –
+					und spielt es als Kassette, mit drehenden Spulen, VU-Metern und leuchtendem Display.`,
+				"image": "Tape Player: ein Kassettendeck-Fenster, das Autumn Leaves spielt, mit Spulen, VU-Metern und Spektrumanalyse",
+			},
+			"download": "Für {platform} herunterladen",
+			"requirements": "Ab macOS 10.15. Gemessene Anzeigen und Bandemulation brauchen macOS 14.2.",
+			"features": {
+				"anyPlayer": {
+					"title": "Jeder Player",
+					"text": "Alles, was laut macOS gerade läuft. Play, Pause, Vor und Zurück gehen direkt an den Player.",
+				},
+				"measured": {
+					"title": "Anzeigen, die messen",
+					"text": `Schalte die Live-Analyse ein, und VU-Meter und Spektrum messen das echte Audio – mit Nadeln, die
+						anziehen und nachschwingen wie echte.`,
+				},
+				"emulation": {
+					"title": "Bandemulation",
+					"text": `Schickt den Ton des Players auf Wunsch durch das Deck – Gleichlaufschwankungen, Sättigung, Rauschen –,
+						damit das Band färbt, was du hörst. Sie verzögert um etwa 25 ms, bei Videos ist der Ton also leicht versetzt.`,
+				},
+				"spool": {
+					"title": "Spulen zum Springen",
+					"text": "Zieh über das Kassettenfenster, und die Spulen spulen mit.",
+				},
+			},
+			"layout": "Sechs Module zum Umsortieren oder Ausblenden, drei Farbvarianten und ein Fenster, das obenauf schwebt oder auf dem Schreibtisch liegt.",
+			"fx": {
+				"title": "Tape Player FX",
+				"text": `<p>Eine Bandemulation, die der Seele treu bleibt, nicht nur im Klang, sondern auch in Bedienung und
+					Rauschen. Gebaut für den Gebrauch und die Musikproduktion.</p>
+					<p>Fünf Bandsorten von abgenutzt bis Metall, fünf Geräte-Epochen, Wobble, Flutter, Rauschen und Sättigung –
+					mit Vergleich und Pegelangleich, um genau zu hören, was es tut.</p>`,
+				"images": {
+					"dark": "Tape Player FX im dunklen Design: eine Kassette, Bandtypen und die Regler für Charakter und Master",
+					"platinum": "Tape Player FX im hellen Platinum-Design",
+				},
+			},
+		},
+		// Nicht gelistet: /products/photos-relinker, nur über den Link erreichbar
+		"photosRelinker": {
+			"meta": {
+				"title": "Photos Relinker – deine Fotos-Mediathek reparieren, nachdem du die Originale verschoben hast",
+				"description": `Fotos auf ein NAS oder eine externe Festplatte verschoben, und jetzt ist deine Mediathek voller
+					Fehler? Photos Relinker zeigt ihr in Minuten den neuen Ort, die Metadaten bleiben erhalten.`,
+			},
+			"hero": {
+				"headline": "Fotos verschoben? Verknüpf sie alle auf einmal neu.",
+				"sub": `Fotos kann deine Originale außerhalb der Mediathek aufbewahren. Verschiebst du sie auf ein NAS oder eine
+					externe Festplatte, ist die ganze Mediathek voller Fehler. Photos Relinker zeigt ihr den neuen Ort: tausend
+					Fotos und Videos in ein paar Minuten, die Metadaten bleiben erhalten. Keine neue Mediathek, kein
+					Neuverknüpfen von Hand, eins nach dem anderen.`,
+			},
+			"download": "Für {platform} herunterladen",
+			"requirements": "Ab macOS 14.",
+			"steps": {
+				"choose": {
+					"title": "Mediathek und Ordner wählen",
+					"text": "Zieh deine Mediathek und den Ordner, in dem die Originale jetzt liegen, ins Fenster.",
+				},
+				"scan": {
+					"title": "Scannen",
+					"text": "Es sucht jedes fehlende Original in diesem Ordner. Der Scan liest nur, Fotos darf also offen bleiben.",
+				},
+				"relink": {
+					"title": "Neu verknüpfen",
+					"text": "Dafür müssen Fotos und seine Hintergrunddienste geschlossen sein. Die App kann sie für dich beenden.",
+				},
+			},
+			"screenshot": "Photos Relinker: eine gewählte Mediathek und ein Ordner, und die fehlenden Originale, die es gefunden hat",
+		},
 		"DialApp": {
 			"sectionSummary": `Behalte deine Fenster auf macOS im Griff.
 			<br></br>

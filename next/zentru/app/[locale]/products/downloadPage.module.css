@@ -1,0 +1,106 @@
+/*
+	The unlisted download pages – Tape Player and Photos Relinker. Set like the SpeedSwitch page,
+	so the products people can download read as one family, but not imported from it: that file is
+	SpeedSwitch's own, and a change made for its page shouldn't move these.
+*/
+
+/* On a phone the two halves stack into rows, which the grid itself doesn't space */
+.hero {
+	row-gap: var(--paddingUnit);
+}
+
+.eyebrow {
+	font-family: var(--monoFont);
+	font-size: 0.7em;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	color: var(--l2);
+	margin-bottom: var(--smallPad);
+}
+
+.headline {
+	font-size: min(calc(var(--largerFontSize) * 1.7), 11vw);
+	line-height: 1.08em;
+	margin-bottom: var(--paddingUnit);
+}
+
+.sub {
+	max-width: 620px;
+}
+
+.ctaRow {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: var(--smallPad);
+}
+
+.note {
+	font-size: 0.8em;
+	color: var(--l2);
+}
+
+.heroImage {
+	justify-self: center;
+	align-self: center;
+	width: 100%;
+	max-width: 440px;
+	height: auto;
+}
+
+.cards {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(min(230px, 100%), 1fr));
+	gap: var(--grid-gap);
+}
+
+.card {
+	padding: var(--paddingUnit);
+	border-radius: var(--borderRadius);
+	background-color: var(--l6);
+}
+
+/* A heading by role, sized as a label: text.css would draw an h2 at section size */
+.cardTitle {
+	font-size: var(--normalFontSize);
+	font-weight: 400;
+	line-height: calc(var(--normalFontSize) + 4px);
+	margin-bottom: calc(var(--paddingUnit) / 2);
+}
+
+/* Numbered from the list itself, so reordering the steps renumbers them */
+.steps {
+	counter-reset: step;
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+
+/* No list margins: text.css spaces every item but the last, which would leave the cards uneven */
+.steps > li {
+	counter-increment: step;
+	margin: 0;
+}
+
+.steps .cardTitle::before {
+	content: counter(step) ". ";
+	color: var(--l2);
+}
+
+/* Two screenshots of the same size side by side, one under the other on a phone */
+.pair {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: var(--grid-gap);
+}
+
+.pair img {
+	width: 100%;
+	height: auto;
+}
+
+@media screen and (max-width: 730px) {
+	.pair {
+		grid-template-columns: 1fr;
+	}
+}

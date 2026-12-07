@@ -356,6 +356,85 @@ export default {
 				"manualClaim": "Didn't the app come back to the front? Open SpeedSwitch",
 			},
 		},
+		// Unlisted: /products/tape-player, reached by its link only
+		"tapePlayer": {
+			"meta": {
+				"title": "Tape Player — an 80s cassette deck for your Mac",
+				"description": `Whatever is playing on your Mac, as a cassette deck: moving reels, VU meters measured from the actual
+					audio, and tape emulation if you want it. With Tape Player FX for music production.`,
+			},
+			"hero": {
+				"headline": "An 80s cassette deck for your Mac desktop.",
+				"sub": `It reads whatever is playing — Apple Music, Spotify, a browser tab, anything that reports to macOS — and
+					plays it as a tape, with moving reels, VU meters and a glowing display.`,
+				"image": "Tape Player: a cassette deck window playing Autumn Leaves, with reels, VU meters and a spectrum analyser",
+			},
+			"download": "Download for {platform}",
+			"requirements": "macOS 10.15 or later. The measured meters and tape emulation need macOS 14.2.",
+			"features": {
+				"anyPlayer": {
+					"title": "Any player",
+					"text": "Whatever macOS knows is playing. Play, pause, next and previous go straight back to the player.",
+				},
+				"measured": {
+					"title": "Meters that measure",
+					"text": `Switch on the live analyser and the VU meters and the spectrum are measured from the actual audio, with
+						needles that rise and overshoot like real ones.`,
+				},
+				"emulation": {
+					"title": "Tape emulation",
+					"text": `Runs the player's audio through the deck if you like — wow and flutter, saturation, hiss — so the tape
+						colours what you hear. It adds about 25 ms, so a video's lip sync drifts slightly.`,
+				},
+				"spool": {
+					"title": "Spool to seek",
+					"text": "Drag across the cassette window and the reels spool with you.",
+				},
+			},
+			"layout": "Six modules to reorder or switch off, three colourways, and a window that floats on top or sits on the desktop.",
+			"fx": {
+				"title": "Tape Player FX",
+				"text": `<p>True to the soul tape emulation, not only in sound, but also interaction and noise. Built for use and
+					music production.</p>
+					<p>Five tape types from worn to metal, five machine eras, wobble, flutter, hiss and saturation, with compare
+					and level match to hear exactly what it does.</p>`,
+				"images": {
+					"dark": "Tape Player FX in its dark skin: a cassette, tape types, and the character and master controls",
+					"platinum": "Tape Player FX in its light Platinum skin",
+				},
+			},
+		},
+		// Unlisted: /products/photos-relinker, reached by its link only
+		"photosRelinker": {
+			"meta": {
+				"title": "Photos Relinker — fix your Photos library after moving the originals",
+				"description": `Moved your photos to a NAS or an external drive, and now your Photos library is full of errors?
+					Photos Relinker points it at the new location in minutes, with the metadata intact.`,
+			},
+			"hero": {
+				"headline": "Moved your photos? Relink them all at once.",
+				"sub": `Photos can keep your originals outside its library. Move them to a NAS or an external drive, and the
+					whole library fills with errors. Photos Relinker points it at their new location: a thousand photos and
+					videos in a couple of minutes, with their metadata intact. No new library, no relinking one by one.`,
+			},
+			"download": "Download for {platform}",
+			"requirements": "macOS 14 or later.",
+			"steps": {
+				"choose": {
+					"title": "Choose the library and the folder",
+					"text": "Drop your library and the folder the originals are in now onto the window.",
+				},
+				"scan": {
+					"title": "Scan",
+					"text": "It looks for every missing original in that folder. Scanning only reads, so Photos can stay open.",
+				},
+				"relink": {
+					"title": "Relink",
+					"text": "For this, Photos and its background services have to be closed. The app can quit them for you.",
+				},
+			},
+			"screenshot": "Photos Relinker: a library and a folder chosen, and the missing originals it found",
+		},
 		"DialApp": {
 			"sectionSummary": `Get a hold of your windows on macOS.
 			<br></br>
