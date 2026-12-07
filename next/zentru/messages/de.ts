@@ -375,7 +375,7 @@ export default {
 			// TODO: Get the gaming aspect in there, "Windowswitching like gaming", "switch windows with like Tony Stark"
 			"headsection": {
 				"whatItIs": "Fenster wechseln, produktiv mit Emotionen",
-				"reason": "Keine leeren Fahrten mit deinem Cursor, das Menü ist immer <accent>dort, wo du bist</accent>.",
+				"reason": "Keine leeren Fahrten mit deinem Cursor, das Menü ist immer dort, wo du bist.",
 			},
 			"earlyAccess": {
 				"getEarlyAccess": "Hol dir deinen Vorabzugang",

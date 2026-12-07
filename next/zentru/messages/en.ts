@@ -364,7 +364,7 @@ export default {
 			// TODO: Get the gaming aspect in there, "Windowswitching like gaming", "switch windows with like Tony Stark"
 			"headsection": {
 				"whatItIs": "Window switching, productive with emotions",
-				"reason": "No empty travels with your cursor, the menu is always <accent>where you are</accent>.",
+				"reason": "No empty travels with your cursor, the menu is always where you are.",
 			},
 			"earlyAccess": {
 				"getEarlyAccess": "Get early access to DialApp",
