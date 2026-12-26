@@ -356,7 +356,7 @@ export default {
 				"manualClaim": "Didn't the app come back to the front? Open SpeedSwitch",
 			},
 		},
-		// Unlisted: /products/tape-player, reached by its link only
+		// /products/tape-player, linked from /services only
 		"tapePlayer": {
 			"meta": {
 				"title": "Tape Player — an 80s cassette deck for your Mac",
@@ -404,7 +404,7 @@ export default {
 				},
 			},
 		},
-		// Unlisted: /products/photos-relinker, reached by its link only
+		// /products/photos-relinker, linked from /services only
 		"photosRelinker": {
 			"meta": {
 				"title": "Photos Relinker — fix your Photos library after moving the originals",

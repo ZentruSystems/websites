@@ -1,7 +1,7 @@
 # Photos Relinker download page
 
-Route: `/products/photos-relinker`. **Unlisted**: `noindex, nofollow`, and deliberately absent
-from the products overview, the nav, `app/sitemap.ts` and `llms.txt`. Reachable by its link only.
+Route: `/products/photos-relinker`. Linked from a tile on `/services` and nowhere else: `noindex,
+nofollow`, and deliberately absent from the products overview, the nav, `app/sitemap.ts` and `llms.txt`.
 
 Short on purpose: what goes wrong, what the app does about it, the download, and the three steps.
 

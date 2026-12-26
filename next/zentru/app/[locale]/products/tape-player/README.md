@@ -1,7 +1,7 @@
 # Tape Player download page
 
-Route: `/products/tape-player`. **Unlisted**: `noindex, nofollow`, and deliberately absent from
-the products overview, the nav, `app/sitemap.ts` and `llms.txt`. Reachable by its link only.
+Route: `/products/tape-player`. Linked from a tile on `/services` and nowhere else: `noindex,
+nofollow`, and deliberately absent from the products overview, the nav, `app/sitemap.ts` and `llms.txt`.
 
 | File | What it holds |
 |---|---|

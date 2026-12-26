@@ -12,8 +12,8 @@ export async function generateMetadata(): Promise<Metadata> {
 	return {
 		title: t("title"),
 		description: t("description"),
-		// Unlisted: reached by its link only, so it stays out of search – and off the sitemap,
-		// llms.txt and the products overview
+		// Linked from /services only: kept out of search, and off the sitemap, llms.txt and the
+		// products overview
 		robots: { index: false, follow: false },
 	};
 }

@@ -14,3 +14,8 @@
 	text-align: center;
 	padding-inline: var(--smallPad);
 }
+
+/* Half the height of the row above: two apps, not the site's main offers */
+.appRow {
+	min-height: calc((100vh - var(--nav-height)) / 2);
+}
