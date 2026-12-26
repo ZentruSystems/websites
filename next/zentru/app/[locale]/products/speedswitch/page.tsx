@@ -23,14 +23,6 @@ import Image from "next/image";
 const heroId = "speedswitch-hero";
 const finalCtaId = "speedswitch-final-cta";
 
-/** Trial length, price and platforms appear in several messages */
-const productValues = {
-	days: `${speedSwitch.trialDays}`,
-	price: speedSwitch.price,
-	macOs: speedSwitch.minMacOs,
-	windows: speedSwitch.minWindows,
-};
-
 export async function generateMetadata(): Promise<Metadata> {
 	const t = await getTranslations("Products.speedswitch");
 
@@ -68,7 +60,6 @@ export default function SpeedSwitchPage() {
 			<LimitsSection />
 			{/* <PenSection /> */}
 			<PrivacySection />
-			<PricingSection />
 			<FaqSection />
 			<FinalCtaSection />
 		</div>
@@ -97,7 +88,7 @@ async function Hero() {
 			<p className={style.eyebrow}>{t("meta.title")}</p>
 			<h1 className={`light ${style.heroHeadline}`}>{t("hero.headline")}</h1>
 			<p className={`${style.heroSub} bMarg`}>{t("hero.sub")}</p>
-			<DownloadCta placement="hero" full note={t("hero.micro", productValues)} />
+			<DownloadCta placement="hero" note={t("hero.micro")} />
 		</div>
 	</section>;
 }
@@ -174,7 +165,7 @@ async function WorkaroundsSection() {
 	</section>;
 }
 
-/** Said here so nobody has to find it out after paying. */
+/** Said here so nobody has to find it out after installing. */
 async function LimitsSection() {
 	const t = await getTranslations("Products.speedswitch.limits");
 
@@ -223,37 +214,6 @@ async function PrivacySection() {
 	</Section>;
 }
 
-async function PricingSection() {
-	const t = await getTranslations("Products.speedswitch");
-
-	return <section className="vhGrid vPad bg-l5">
-		<h2 className="s4 e8 ph-s1 ph-e5" style={{textAlign:"center"}}>{t("pricing.title", productValues)}</h2>
-		<div className={`s4 e8 ph-s1 ph-e5 hCenter ${style.priceBox}`}>
-			<p className={style.priceAnchor}>
-				{t("pricing.anchor", { regular: speedSwitch.regularPrice })}
-			</p>
-			<ul className={style.priceList}>
-				<li>{t("pricing.items.trial", productValues)}</li>
-				<li>{t("pricing.items.platforms", productValues)}</li>
-				<li>{t("pricing.items.machines", { machines: `${speedSwitch.machines}` })}</li>
-				<li>{t("pricing.items.updates")}</li>
-				<li>{t("pricing.items.refund", { days: `${speedSwitch.refundDays}` })}</li>
-			</ul>
-			<DownloadCta placement="pricing" full note={t("hero.micro", productValues)} />
-		</div>
-		<p className={`s4 e8 ph-s1 ph-e5 hCenter${style.priceNote}`}>
-			{t("pricing.note", productValues)}
-			{" "}
-			<Link
-				className="hover-fg fg-l2 decorationC-l4 hoverUnderlineAnimation underline"
-				href={`mailto:${speedSwitch.supportEmail}`}
-			>
-				{speedSwitch.supportEmail}
-			</Link>
-		</p>
-	</section>;
-}
-
 async function FaqSection() {
 	const t = await getTranslations("Products.speedswitch.faq");
 
@@ -271,7 +231,7 @@ async function FinalCtaSection() {
 	return <section id={finalCtaId} className="vhGrid vPad bg-l6">
 		<div className="s1 e12 ph-s1 ph-e5">
 			<h2>{t("title")}</h2>
-			<DownloadCta placement="final" full note={t("micro", productValues)} />
+			<DownloadCta placement="final" note={t("micro", { macOs: speedSwitch.minMacOs, windows: speedSwitch.minWindows })} />
 		</div>
 	</section>;
 }

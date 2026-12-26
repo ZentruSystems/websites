@@ -17,9 +17,7 @@ declare global {
 type DownloadCtaProps = {
 	/** Where on the page this CTA sits – reported as `source` on the analytics event */
 	placement: string;
-	/** Also render the buy button */
-	full?: boolean;
-	/** Trial micro-copy, next to the link to the other platform */
+	/** Micro-copy, next to the link to the other platform */
 	note?: string;
 	/** One row, for the sticky bar: the other platform moves next to the button instead of below it */
 	compact?: boolean;
@@ -41,12 +39,12 @@ function detectPlatform(): Platform | null {
 }
 
 /**
- * Download and buy buttons.
+ * The download button.
  *
  * The platform is detected only to decide which one leads – the other one stays visible
  * underneath, because detection is a convenience and not a gate.
  */
-export default function DownloadCta({ placement, full = false, note, compact = false }: DownloadCtaProps) {
+export default function DownloadCta({ placement, note, compact = false }: DownloadCtaProps) {
 	const t = useTranslations("Products.speedswitch.cta");
 	const [platform, setPlatform] = useState<Platform | null>(null);
 	const [source, setSource] = useState<string | null>(null);
@@ -69,8 +67,6 @@ export default function DownloadCta({ placement, full = false, note, compact = f
 		track("download_click", { platform: target, src: source, source: placement });
 	}
 
-	const checkoutHref = source == null ? speedSwitch.checkoutUrl : withSource(speedSwitch.checkoutUrl, source);
-
 	const otherPlatformLink = <a
 		className="hover-fg fg-l1 l4 hoverUnderlineAnimation underline"
 		href={downloadHref(secondary)}
@@ -90,13 +86,6 @@ export default function DownloadCta({ placement, full = false, note, compact = f
 					? t("downloadFor", { platform: platformLabels[primary] })
 					: t("download")}
 			</a>
-			{full && <a
-				className="buttonSecondary hover"
-				href={checkoutHref}
-				onClick={() => track("buy_click", { src: source, source: placement })}
-			>
-				{t("buy", { price: speedSwitch.price })}
-			</a>}
 			{compact && <span className={style.ctaNote}>{otherPlatformLink}</span>}
 		</div>
 		{!compact && <p className={`${style.ctaNote} tMarg`}>

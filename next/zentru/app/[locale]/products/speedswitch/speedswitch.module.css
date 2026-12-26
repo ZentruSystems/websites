@@ -264,45 +264,6 @@
 	background-color: var(--primaryAccentColor);
 }
 
-/* Pricing */
-
-.priceBox {
-	padding: var(--normalPadding);
-	border-radius: var(--borderRadius);
-	background-color: var(--l6);
-	max-width: 620px;
-}
-
-.priceList {
-	list-style: none;
-	margin-top: 0;
-	margin-bottom: var(--paddingUnit);
-}
-
-.priceList li {
-	margin-left: 0;
-	font-weight: 200;
-	line-height: calc(var(--normalFontSize) * 1.6);
-	border-bottom: 1px solid var(--l5);
-}
-
-.priceList li:last-child {
-	border-bottom: none;
-}
-
-.priceNote {
-	font-size: 0.8em;
-	color: var(--l2);
-	max-width: 620px;
-	margin-top: var(--paddingUnit);
-}
-
-.priceAnchor {
-	font-size: 0.8em;
-	color: var(--l2);
-	margin-bottom: var(--paddingUnit);
-}
-
 /* FAQ */
 
 .faqItem {

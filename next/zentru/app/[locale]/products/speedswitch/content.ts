@@ -31,7 +31,6 @@ export const faqKeys = [
 	"fineAdjust",
 	"dpiButton",
 	"tablet",
-	"usageDays",
 	"apps",
 	"appStore",
 	"linux",

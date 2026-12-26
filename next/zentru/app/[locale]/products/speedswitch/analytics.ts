@@ -7,7 +7,6 @@
  * with no web counterpart.
  *
  * download_click    – someone left for an installer, with the channel that brought them
- * buy_click         – someone left for checkout
  * install_confirmed – the app opened /welcome on first launch; download → install per channel
  */
 
@@ -20,7 +19,7 @@ declare global {
 	}
 }
 
-export type SpeedSwitchEvent = "download_click" | "buy_click" | "install_confirmed";
+export type SpeedSwitchEvent = "download_click" | "install_confirmed";
 
 /**
  * The queue the tag itself uses.
