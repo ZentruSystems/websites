@@ -1,3 +1,4 @@
+import Section from "@/app/Section";
 import { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
 import Image from "next/image";
@@ -12,8 +13,7 @@ export async function generateMetadata(): Promise<Metadata> {
 	return {
 		title: t("title"),
 		description: t("description"),
-		// Linked from /services only: kept out of search, and off the sitemap, llms.txt and the
-		// products overview
+		// Linked from the products overview, but kept out of search, the sitemap and llms.txt
 		robots: { index: false, follow: false },
 	};
 }
@@ -56,4 +56,32 @@ export default async function PhotosRelinkerPage() {
 			/>}
 		</section>
 	</>;
+}
+
+/**
+ * The card on the products overview, after Tape Player's. Text only until `photosRelinker.screenshot`
+ * is set – then the screenshot fills the sliding aside, like the deck on Tape Player's card.
+ */
+export async function PhotosRelinkerSection() {
+	const t = await getTranslations("Products.photosRelinker");
+	const screenshot = photosRelinker.screenshot;
+
+	return <Section
+		className="paragraphSpaceLarger"
+		asideContainerStyle={{ placeContent: "center" }}
+		title={photosRelinker.name}
+		aside={screenshot && <Image
+			className="ph-NoFloat RightFloat From15vw To0"
+			style={{ marginBlock: 10, height: "400px", width: "auto" }}
+			src={screenshot}
+			sizes="500px"
+			alt={t("screenshot")}
+		/>}
+		// Relative, like the other cards: an absolute path would drop the visitor's locale
+		link="products/photos-relinker"
+		isStringAsChild={false}
+	>
+		<p>{t("hero.headline")}</p>
+		<p>{t("hero.sub")}</p>
+	</Section>;
 }

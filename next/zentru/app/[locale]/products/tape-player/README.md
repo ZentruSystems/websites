@@ -1,7 +1,7 @@
 # Tape Player download page
 
-Route: `/products/tape-player`. Linked from a tile on `/services` and from the first card on the
-products overview (`TapePlayerSection`, exported from `page.tsx`). Still `noindex, nofollow`, and
+Route: `/products/tape-player`. Linked from the first card on the products overview
+(`TapePlayerSection`, exported from `page.tsx`) and nowhere else. Still `noindex, nofollow`, and
 absent from the nav, `app/sitemap.ts` and `llms.txt`.
 
 | File | What it holds |
