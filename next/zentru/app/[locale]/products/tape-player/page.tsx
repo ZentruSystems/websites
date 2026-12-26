@@ -1,3 +1,4 @@
+import Section from "@/app/Section";
 import { defaultHtml } from "@/lib/localization";
 import { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
@@ -18,8 +19,7 @@ export async function generateMetadata(): Promise<Metadata> {
 	return {
 		title: t("title"),
 		description: t("description"),
-		// Linked from /services only: kept out of search, and off the sitemap, llms.txt and the
-		// products overview
+		// Linked from /services and the products overview, but kept out of search, the sitemap and llms.txt
 		robots: { index: false, follow: false },
 	};
 }
@@ -72,4 +72,29 @@ export default async function TapePlayerPage() {
 			</div>
 		</section>
 	</>;
+}
+
+/** The card on the products overview – built like RecSection and SpeedSwitchSection. */
+export async function TapePlayerSection() {
+	const t = await getTranslations("Products.tapePlayer");
+
+	return <Section
+		className="paragraphSpaceLarger"
+		asideContainerStyle={{ placeContent: "center" }}
+		title={tapePlayer.name}
+		aside={<Image
+			loading="eager"
+			className="ph-NoFloat RightFloat From15vw To0"
+			style={{ marginBlock: 10, height: "400px", width: "auto" }}
+			src={playerImage}
+			sizes="330px"
+			alt={t("hero.image")}
+		/>}
+		// Relative, like the other cards: an absolute path would drop the visitor's locale
+		link="products/tape-player"
+		isStringAsChild={false}
+	>
+		<p>{t("hero.headline")}</p>
+		<p>{t("hero.sub")}</p>
+	</Section>;
 }

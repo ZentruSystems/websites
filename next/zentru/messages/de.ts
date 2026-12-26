@@ -346,7 +346,7 @@ export default {
 				"manualClaim": "Die App ist nicht in den Vordergrund gekommen? SpeedSwitch öffnen",
 			},
 		},
-		// /products/tape-player, nur von /services verlinkt
+		// /products/tape-player, von /services und der Produktübersicht verlinkt
 		"tapePlayer": {
 			"meta": {
 				"title": "Tape Player – ein 80er-Kassettendeck für deinen Mac",
