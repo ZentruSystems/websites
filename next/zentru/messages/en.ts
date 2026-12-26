@@ -356,7 +356,7 @@ export default {
 				"manualClaim": "Didn't the app come back to the front? Open SpeedSwitch",
 			},
 		},
-		// /products/tape-player, linked from /services only
+		// /products/tape-player, linked from /services and the products overview
 		"tapePlayer": {
 			"meta": {
 				"title": "Tape Player — an 80s cassette deck for your Mac",

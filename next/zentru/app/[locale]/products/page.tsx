@@ -2,9 +2,11 @@ import { RecSection } from "./.rec/page";
 import { DialAppSection } from "./DialApp/page";
 import { ToolsSection } from "./tools/page";
 import { SpeedSwitchSection } from "./speedswitch/page";
+import { TapePlayerSection } from "./tape-player/page";
 
 export default function Page() {
 	return <>
+	<TapePlayerSection/>
 	<SpeedSwitchSection/>
 	<DialAppSection/>
 	<RecSection/>
