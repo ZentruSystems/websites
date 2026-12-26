@@ -367,7 +367,7 @@ export default {
 				"manualClaim": "Die App ist nicht in den Vordergrund gekommen? SpeedSwitch öffnen",
 			},
 		},
-		// /products/tape-player, von /services und der Produktübersicht verlinkt
+		// /products/tape-player, von der Produktübersicht verlinkt
 		"tapePlayer": {
 			"meta": {
 				"title": "Tape Player – ein 80er-Kassettendeck für deinen Mac",
@@ -415,7 +415,7 @@ export default {
 				},
 			},
 		},
-		// /products/photos-relinker, nur von /services verlinkt
+		// /products/photos-relinker, von der Produktübersicht verlinkt
 		"photosRelinker": {
 			"meta": {
 				"title": "Photos Relinker – deine Fotos-Mediathek reparieren, nachdem du die Originale verschoben hast",

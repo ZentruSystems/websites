@@ -19,7 +19,7 @@ export async function generateMetadata(): Promise<Metadata> {
 	return {
 		title: t("title"),
 		description: t("description"),
-		// Linked from /services and the products overview, but kept out of search, the sitemap and llms.txt
+		// Linked from the products overview, but kept out of search, the sitemap and llms.txt
 		robots: { index: false, follow: false },
 	};
 }
